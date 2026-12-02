@@ -1,0 +1,80 @@
+# Google AI Pro / Gemini Pro 国内购买全攻略：代充、成品独享号、Ultra、反重力 Antigravity 怎么选？（附价格表·不成功退款）
+
+国内用户在 Google One 页面点击「升级到 Google AI Pro」时，通常会被三道门槛拦住：**账号地区不支持（提示此优惠不适用于您的地区）、国内银联/双币卡绑卡被拒、共享节点触发 IP 风控封号**。
+
+这篇把国内开通 **Gemini Pro / Gemini Ultra** 的几条现实路径拆清楚，并整理了 [mChen AI 军火库](https://mchenhub.me) 在售的全部谷歌相关商品与价格，方便按预算和稳定性直接对号入座。所有商品**开通不成功全额退款**。
+
+> 🛒 **官方商城：[https://mchenhub.me](https://mchenhub.me)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
+
+## 在售套餐价格表
+
+| 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
+| --- | --- | --- | --- | --- |
+| 🌟 Gemini 代开 3 个月 | ¥20.50 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看 / 购买](https://mchenhub.me/item/564) |
+| 🔥 Gemini 正规充值 Pro 1 个月成品账号 | ¥68.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4 | [查看 / 购买](https://mchenhub.me/item/513) |
+| Gemini Pro 成品账号 | ¥39.00 | 自动发货 | 只承诺 Gemini Pro 标识，基本不可用反重力 | [查看 / 购买](https://mchenhub.me/item/16) |
+| 🔥 Gemini Ultra 5x / 20x 成品账号 | ¥242.00 | 自动发货 | 实付非 bug 号，能用最新模型与高配额 | [查看 / 购买](https://mchenhub.me/item/488) |
+| Gemini Ultra 5x / 20x 代开通 | ¥415.00 | 官方代开 | 直接开到你自己的 Google 账号 | [查看 / 购买](https://mchenhub.me/item/701) |
+| 谷歌疑难杂症解决（首登 / 反重力扫码） | ¥69.00 | 人工处理 | 解决登录验证与反重力扫码问题 | [查看 / 购买](https://mchenhub.me/item/629) |
+| 超高权重谷歌邮箱 | ¥20.90 | 自动发货 | 适合个人长期自用 | [查看 / 购买](https://mchenhub.me/item/155) |
+| 全新谷歌个人邮箱（批发） | ¥8.25 | 自动发货 | 适合批量业务 | [查看 / 购买](https://mchenhub.me/item/546) |
+| 谷歌长效接码 | ¥8.00 | 自动发货 | 选对 100% 来码，无售后 | [查看 / 购买](https://mchenhub.me/item/509) |
+
+> 以上价格与库存以 [官网页面](https://mchenhub.me) 实时显示为准。
+
+## 国内直订 Google AI Pro 卡在哪？
+
+1. **地区限制**：Google AI Pro 覆盖一百多个国家和地区，但不包含中国大陆，普通国区号看不到升级入口或直接报错。
+2. **支付限制**：国内主流信用卡与虚拟卡段经常触发风控拒付。
+3. **风控限制**：公共机场 IP 复用严重，容易出现 `Something went wrong` 或直接封号。
+
+## 不同路径怎么选？
+
+- **低价尝鲜**：选 [Gemini 代开 3 个月（¥20.50）](https://github.com/jsnjcm/gemini-3month-trial)，不到 7 元/月先体验 Gemini 4 与反重力。
+- **稳定主力**：选 [正规充值 Pro 1 个月成品号（¥68）](https://mchenhub.me/item/513)，真实付费开通，稳定性最好。
+- **重度研发 / 高配额**：选 [Gemini Ultra 成品号（¥242）](https://mchenhub.me/item/488) 或 [代开通到自己号（¥415）](https://mchenhub.me/item/701)。
+
+## 售后与退款说明（开通不成功全额退款）
+
+- **开通不成功 / 充值失败 / 未发货 → 100% 全额退款**，原路退回，不扣任何费用。
+- 退款按「有责 / 无责」规则处理：**店铺原因不扣费**；客户自身原因（买错商品、卡密购买后不想使用等）扣除 10% 手续费。
+- 自动发货商品下单后可在网站顶部 [订单查询](https://mchenhub.me) 查看卡密或账号信息；代充类商品按页面指引提交信息或联系在线客服处理。
+- 游客下单请填写 **11 位以上联系方式（建议手机号）**，防止卡密被撞库扫走；建议注册账号后下单。
+- 各商品质保周期以商品标题及详情页说明为准，收到后请**第一时间登录验证**。
+
+## 到手后的防风控避坑清单
+
+买到账号或完成代充只是第一步，能不能长期稳住使用，关键看网络和使用习惯：
+
+1. **IP 干净、稳定、地区固定**：优先使用住宅 IP 或独享静态节点，避免今天美国、明天日本、后天新加坡频繁切换。公共机场的高复用共享节点是风控重灾区。
+2. **一号一环境**：使用独立的浏览器配置文件（Profile）或指纹浏览器，避免在同一个浏览器里同时登录多个同类海外账号。
+3. **开启全局代理**：规则模式容易导致部分认证或风控接口直连，暴露本地真实 IP。
+4. **固定常用设备**：不要短时间内在手机、电脑、平板等多台设备间高频切换登录。
+5. **收到后立即核验**：成品号到手后及时登录、修改密码、换绑辅助邮箱并确认会员状态；在质保期内发现异常及时联系客服。
+
+## 常见问题（FAQ）
+
+**买成品号好还是代开通到自己账号好？**
+已有干净美区号且希望云盘和记录留在自己名下，选代开通；不想折腾账号地区和绑卡问题，直接买成品独享号更省事。
+
+**出现 Something went wrong 怎么办？**
+多数是当前代理节点被临时标记，切换干净的美国节点、清理浏览器缓存并开启全局模式重试。
+
+**开通失败能退款吗？**
+能，开通不成功或店铺原因导致的问题全额退款。
+
+## 下单前 60 秒核对清单
+
+- **网络环境**：是否已有稳定干净的代理节点？没有的话建议先准备好网络环境再下单。
+- **使用周期**：只是尝鲜或低频使用，优先选低价月卡或体验档；长期高频生产力使用，选正规直充或年付更省心。
+- **售后规则**：看清商品标题里标注的质保时长（如「仅开通无售后」或「质保 30 天 / 1 年」），避免理解偏差。
+- **联系方式**：下单时填写 11 位以上联系方式（推荐手机号），并妥善保存订单号。
+
+👉 [前往 mChen AI 军火库官网查看实时库存与价格](https://mchenhub.me)
+
+## 相关分组导航
+
+[gemini-3month-trial](https://github.com/jsnjcm/gemini-3month-trial) · [claude-pro-china](https://github.com/jsnjcm/claude-pro-china) · [chatgpt-plus-china](https://github.com/jsnjcm/chatgpt-plus-china) · [grok-x-cursor-china](https://github.com/jsnjcm/grok-x-cursor-china) · [muse-ai-account](https://github.com/jsnjcm/muse-ai-account) · [perplexity-pro-china](https://github.com/jsnjcm/perplexity-pro-china) · [heygen-pro-account](https://github.com/jsnjcm/heygen-pro-account) · [canva-pro-china](https://github.com/jsnjcm/canva-pro-china) · [kling-ai-account](https://github.com/jsnjcm/kling-ai-account) · [capcut-pro-account](https://github.com/jsnjcm/capcut-pro-account) · [youtube-premium-china](https://github.com/jsnjcm/youtube-premium-china) · [microsoft-office365-account](https://github.com/jsnjcm/microsoft-office365-account)
+
+---
+> 免责声明：本仓库仅用于商品信息整理与使用指南，与 Google、OpenAI、Anthropic、xAI、Microsoft 等官方机构无隶属关系。请遵守各平台服务条款及当地法律法规。

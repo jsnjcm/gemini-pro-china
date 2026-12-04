@@ -2,30 +2,30 @@
 
 [![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/commits/main)
 [![GitHub stars](https://img.shields.io/github/stars/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/stargazers)
-[![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchenhub.me)
-[![Refund Policy](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchenhub.me)
+[![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchenhub.me?from=61353)
+[![Refund Policy](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchenhub.me?from=61353)
 
 国内用户在 Google One 页面点击「升级到 Google AI Pro」时，通常会被三道门槛拦住：**账号地区不支持（提示此优惠不适用于您的地区）、国内银联/双币卡绑卡被拒、共享节点触发 IP 风控封号**。
 
-这篇把国内开通 **Gemini Pro / Gemini Ultra** 的几条现实路径拆清楚，并整理了 [mChen AI 军火库](https://mchenhub.me) 在售的全部谷歌相关商品与价格，方便按预算和稳定性直接对号入座。所有商品**开通不成功全额退款**。
+这篇把国内开通 **Gemini Pro / Gemini Ultra** 的几条现实路径拆清楚，并整理了 [mChen AI 军火库](https://mchenhub.me?from=61353) 在售的全部谷歌相关商品与价格，方便按预算和稳定性直接对号入座。所有商品**开通不成功全额退款**。
 
-> 🛒 **官方商城：[https://mchenhub.me](https://mchenhub.me)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
+> 🛒 **官方商城：[https://mchenhub.me?from=61353](https://mchenhub.me?from=61353)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
 
 ## 在售套餐价格表
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| 🌟 Gemini 代开 3 个月 | ¥20.90 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看 / 购买](https://mchenhub.me/item/564) |
-| 🔥 Gemini 正规充值 Pro 1 个月成品账号 | ¥73.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4 | [查看 / 购买](https://mchenhub.me/item/513) |
-| Gemini Pro 成品账号 | ¥39.00 | 自动发货 | 只承诺 Gemini Pro 标识，基本不可用反重力 | [查看 / 购买](https://mchenhub.me/item/16) |
-| 🔥 Gemini Ultra 5x / 20x 成品账号 | ¥242.00 | 自动发货 | 实付非 bug 号，能用最新模型与高配额 | [查看 / 购买](https://mchenhub.me/item/488) |
-| Gemini Ultra 5x / 20x 代开通 | ¥415.00 | 官方代开 | 直接开到你自己的 Google 账号 | [查看 / 购买](https://mchenhub.me/item/701) |
-| 谷歌疑难杂症解决（首登 / 反重力扫码） | ¥69.00 | 人工处理 | 解决登录验证与反重力扫码问题 | [查看 / 购买](https://mchenhub.me/item/629) |
-| 超高权重谷歌邮箱 | ¥29.00 | 自动发货 | 适合个人长期自用 | [查看 / 购买](https://mchenhub.me/item/155) |
-| 全新谷歌个人邮箱（批发） | ¥15.50 | 自动发货 | 适合批量业务 | [查看 / 购买](https://mchenhub.me/item/546) |
-| 谷歌长效接码 | ¥8.00 | 自动发货 | 选对 100% 来码，无售后 | [查看 / 购买](https://mchenhub.me/item/509) |
+| 🌟 Gemini 代开 3 个月 | ¥20.90 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看 / 购买](https://mchenhub.me/item/564?from=61353) |
+| 🔥 Gemini 正规充值 Pro 1 个月成品账号 | ¥73.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4 | [查看 / 购买](https://mchenhub.me/item/513?from=61353) |
+| Gemini Pro 成品账号 | ¥39.00 | 自动发货 | 只承诺 Gemini Pro 标识，基本不可用反重力 | [查看 / 购买](https://mchenhub.me/item/16?from=61353) |
+| 🔥 Gemini Ultra 5x / 20x 成品账号 | ¥242.00 | 自动发货 | 实付非 bug 号，能用最新模型与高配额 | [查看 / 购买](https://mchenhub.me/item/488?from=61353) |
+| Gemini Ultra 5x / 20x 代开通 | ¥415.00 | 官方代开 | 直接开到你自己的 Google 账号 | [查看 / 购买](https://mchenhub.me/item/701?from=61353) |
+| 谷歌疑难杂症解决（首登 / 反重力扫码） | ¥69.00 | 人工处理 | 解决登录验证与反重力扫码问题 | [查看 / 购买](https://mchenhub.me/item/629?from=61353) |
+| 超高权重谷歌邮箱 | ¥29.00 | 自动发货 | 适合个人长期自用 | [查看 / 购买](https://mchenhub.me/item/155?from=61353) |
+| 全新谷歌个人邮箱（批发） | ¥15.50 | 自动发货 | 适合批量业务 | [查看 / 购买](https://mchenhub.me/item/546?from=61353) |
+| 谷歌长效接码 | ¥8.00 | 自动发货 | 选对 100% 来码，无售后 | [查看 / 购买](https://mchenhub.me/item/509?from=61353) |
 
-> 以上价格与库存以 [官网页面](https://mchenhub.me) 实时显示为准。
+> 以上价格与库存以 [官网页面](https://mchenhub.me?from=61353) 实时显示为准。
 
 ## 国内直订 Google AI Pro 卡在哪？
 
@@ -44,14 +44,14 @@
 | **Gemini Ultra 5x / 20x 代开通** | ¥415.00 | 官方代开 | 直接开到自己 Google 账号 | 希望记录和权益留在自己主号 |
 
 - **低价尝鲜**：选 [Gemini 代开 3 个月（¥20.90）](https://github.com/jsnjcm/gemini-3month-trial)，不到 7 元/月先体验 Gemini 4 与反重力。
-- **稳定主力**：选 [正规充值 Pro 1 个月成品号（¥73）](https://mchenhub.me/item/513)，真实付费开通，稳定性最好。
-- **重度研发 / 高配额**：选 [Gemini Ultra 成品号（¥242）](https://mchenhub.me/item/488) 或 [代开通到自己号（¥415）](https://mchenhub.me/item/701)。
+- **稳定主力**：选 [正规充值 Pro 1 个月成品号（¥73）](https://mchenhub.me/item/513?from=61353)，真实付费开通，稳定性最好。
+- **重度研发 / 高配额**：选 [Gemini Ultra 成品号（¥242）](https://mchenhub.me/item/488?from=61353) 或 [代开通到自己号（¥415）](https://mchenhub.me/item/701?from=61353)。
 
 ## 售后与退款说明（开通不成功全额退款）
 
 - **开通不成功 / 充值失败 / 未发货 → 100% 全额退款**，原路退回，不扣任何费用。
 - 退款按「有责 / 无责」规则处理：**店铺原因不扣费**；客户自身原因（买错商品、卡密购买后不想使用等）扣除 10% 手续费。
-- 自动发货商品下单后可在网站顶部 [订单查询](https://mchenhub.me) 查看卡密或账号信息；代充类商品按页面指引提交信息或联系在线客服处理。
+- 自动发货商品下单后可在网站顶部 [订单查询](https://mchenhub.me?from=61353) 查看卡密或账号信息；代充类商品按页面指引提交信息或联系在线客服处理。
 - 游客下单请填写 **11 位以上联系方式（建议手机号）**，防止卡密被撞库扫走；建议注册账号后下单。
 - 各商品质保周期以商品标题及详情页说明为准，收到后请**第一时间登录验证**。
 
@@ -73,11 +73,11 @@
 
 ### 反重力（Antigravity）和 Gemini 4 选哪个套餐最合适？
 
-低预算试水可选 [Gemini 代开 3 个月（¥20.90）](https://github.com/jsnjcm/gemini-3month-trial)；追求 100% 可用 Gemini 4 与稳定体验推荐 [正规充值 Pro 1 个月成品号（¥73.00）](https://mchenhub.me/item/513)；注意 ¥39.00 的普通 Pro 成品号基本不可用反重力。
+低预算试水可选 [Gemini 代开 3 个月（¥20.90）](https://github.com/jsnjcm/gemini-3month-trial)；追求 100% 可用 Gemini 4 与稳定体验推荐 [正规充值 Pro 1 个月成品号（¥73.00）](https://mchenhub.me/item/513?from=61353)；注意 ¥39.00 的普通 Pro 成品号基本不可用反重力。
 
 ### 出现 Something went wrong 怎么办？
 
-多数是当前代理节点被临时标记，切换干净的美国节点、清理浏览器缓存并开启全局模式重试；如遇首登验证或反重力扫码卡住，可使用 [谷歌疑难杂症解决（¥69.00）](https://mchenhub.me/item/629)。
+多数是当前代理节点被临时标记，切换干净的美国节点、清理浏览器缓存并开启全局模式重试；如遇首登验证或反重力扫码卡住，可使用 [谷歌疑难杂症解决（¥69.00）](https://mchenhub.me/item/629?from=61353)。
 
 ### 开通失败能退款吗？
 
@@ -90,7 +90,7 @@
 - **售后规则**：看清商品标题里标注的质保时长（如「仅开通无售后」或「质保 30 天 / 1 年」），避免理解偏差。
 - **联系方式**：下单时填写 11 位以上联系方式（推荐手机号），并妥善保存订单号。
 
-👉 [前往 mChen AI 军火库官网查看实时库存与价格](https://mchenhub.me)
+👉 [前往 mChen AI 军火库官网查看实时库存与价格](https://mchenhub.me?from=61353)
 
 ## 相关分组导航
 

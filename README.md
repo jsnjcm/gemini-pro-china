@@ -1,5 +1,10 @@
 # Google AI Pro / Gemini Pro 国内购买全攻略：代充、成品独享号、Ultra、反重力 Antigravity 怎么选？（附价格表·不成功退款）
 
+[![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/commits/main)
+[![GitHub stars](https://img.shields.io/github/stars/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/stargazers)
+[![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchenhub.me)
+[![Refund Policy](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchenhub.me)
+
 国内用户在 Google One 页面点击「升级到 Google AI Pro」时，通常会被三道门槛拦住：**账号地区不支持（提示此优惠不适用于您的地区）、国内银联/双币卡绑卡被拒、共享节点触发 IP 风控封号**。
 
 这篇把国内开通 **Gemini Pro / Gemini Ultra** 的几条现实路径拆清楚，并整理了 [mChen AI 军火库](https://mchenhub.me) 在售的全部谷歌相关商品与价格，方便按预算和稳定性直接对号入座。所有商品**开通不成功全额退款**。
@@ -10,14 +15,14 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| 🌟 Gemini 代开 3 个月 | ¥20.50 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看 / 购买](https://mchenhub.me/item/564) |
-| 🔥 Gemini 正规充值 Pro 1 个月成品账号 | ¥68.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4 | [查看 / 购买](https://mchenhub.me/item/513) |
+| 🌟 Gemini 代开 3 个月 | ¥20.90 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看 / 购买](https://mchenhub.me/item/564) |
+| 🔥 Gemini 正规充值 Pro 1 个月成品账号 | ¥73.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4 | [查看 / 购买](https://mchenhub.me/item/513) |
 | Gemini Pro 成品账号 | ¥39.00 | 自动发货 | 只承诺 Gemini Pro 标识，基本不可用反重力 | [查看 / 购买](https://mchenhub.me/item/16) |
 | 🔥 Gemini Ultra 5x / 20x 成品账号 | ¥242.00 | 自动发货 | 实付非 bug 号，能用最新模型与高配额 | [查看 / 购买](https://mchenhub.me/item/488) |
 | Gemini Ultra 5x / 20x 代开通 | ¥415.00 | 官方代开 | 直接开到你自己的 Google 账号 | [查看 / 购买](https://mchenhub.me/item/701) |
 | 谷歌疑难杂症解决（首登 / 反重力扫码） | ¥69.00 | 人工处理 | 解决登录验证与反重力扫码问题 | [查看 / 购买](https://mchenhub.me/item/629) |
-| 超高权重谷歌邮箱 | ¥20.90 | 自动发货 | 适合个人长期自用 | [查看 / 购买](https://mchenhub.me/item/155) |
-| 全新谷歌个人邮箱（批发） | ¥8.25 | 自动发货 | 适合批量业务 | [查看 / 购买](https://mchenhub.me/item/546) |
+| 超高权重谷歌邮箱 | ¥29.00 | 自动发货 | 适合个人长期自用 | [查看 / 购买](https://mchenhub.me/item/155) |
+| 全新谷歌个人邮箱（批发） | ¥15.50 | 自动发货 | 适合批量业务 | [查看 / 购买](https://mchenhub.me/item/546) |
 | 谷歌长效接码 | ¥8.00 | 自动发货 | 选对 100% 来码，无售后 | [查看 / 购买](https://mchenhub.me/item/509) |
 
 > 以上价格与库存以 [官网页面](https://mchenhub.me) 实时显示为准。
@@ -28,10 +33,18 @@
 2. **支付限制**：国内主流信用卡与虚拟卡段经常触发风控拒付。
 3. **风控限制**：公共机场 IP 复用严重，容易出现 `Something went wrong` 或直接封号。
 
-## 不同路径怎么选？
+## 不同路径怎么选？（结构化对比）
 
-- **低价尝鲜**：选 [Gemini 代开 3 个月（¥20.50）](https://github.com/jsnjcm/gemini-3month-trial)，不到 7 元/月先体验 Gemini 4 与反重力。
-- **稳定主力**：选 [正规充值 Pro 1 个月成品号（¥68）](https://mchenhub.me/item/513)，真实付费开通，稳定性最好。
+| 方案档位 | 参考价格 | 交付方式 | Gemini 4 / 反重力支持 | 适合人群 |
+| --- | --- | --- | --- | --- |
+| **Gemini 代开 3 个月** | ¥20.90 | 自动发货 | 可用 Gemini 4，仅开通无售后 | 低成本尝鲜、试水反重力 Antigravity |
+| **Gemini Pro 成品账号** | ¥39.00 | 自动发货 | 仅承诺 Pro 标识，基本不可用反重力 | 只需基础 Pro 网页端权益 |
+| **正规充值 Pro 1 个月成品号** | ¥73.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4 | 长期稳定主力使用 |
+| **Gemini Ultra 5x / 20x 成品号** | ¥242.00 | 自动发货 | 实付非 bug 号，最新模型与高配额 | 重度研发 / 高并发调用 |
+| **Gemini Ultra 5x / 20x 代开通** | ¥415.00 | 官方代开 | 直接开到自己 Google 账号 | 希望记录和权益留在自己主号 |
+
+- **低价尝鲜**：选 [Gemini 代开 3 个月（¥20.90）](https://github.com/jsnjcm/gemini-3month-trial)，不到 7 元/月先体验 Gemini 4 与反重力。
+- **稳定主力**：选 [正规充值 Pro 1 个月成品号（¥73）](https://mchenhub.me/item/513)，真实付费开通，稳定性最好。
 - **重度研发 / 高配额**：选 [Gemini Ultra 成品号（¥242）](https://mchenhub.me/item/488) 或 [代开通到自己号（¥415）](https://mchenhub.me/item/701)。
 
 ## 售后与退款说明（开通不成功全额退款）
@@ -54,14 +67,21 @@
 
 ## 常见问题（FAQ）
 
-**买成品号好还是代开通到自己账号好？**
-已有干净美区号且希望云盘和记录留在自己名下，选代开通；不想折腾账号地区和绑卡问题，直接买成品独享号更省事。
+### 买成品号好还是代开通到自己账号好？
 
-**出现 Something went wrong 怎么办？**
-多数是当前代理节点被临时标记，切换干净的美国节点、清理浏览器缓存并开启全局模式重试。
+已有干净美区号且希望云盘和记录留在自己名下，选代开通（如 Gemini Ultra 5x / 20x 代开通 ¥415.00）；不想折腾账号地区和绑卡问题，直接买成品独享号更省事。
 
-**开通失败能退款吗？**
-能，开通不成功或店铺原因导致的问题全额退款。
+### 反重力（Antigravity）和 Gemini 4 选哪个套餐最合适？
+
+低预算试水可选 [Gemini 代开 3 个月（¥20.90）](https://github.com/jsnjcm/gemini-3month-trial)；追求 100% 可用 Gemini 4 与稳定体验推荐 [正规充值 Pro 1 个月成品号（¥73.00）](https://mchenhub.me/item/513)；注意 ¥39.00 的普通 Pro 成品号基本不可用反重力。
+
+### 出现 Something went wrong 怎么办？
+
+多数是当前代理节点被临时标记，切换干净的美国节点、清理浏览器缓存并开启全局模式重试；如遇首登验证或反重力扫码卡住，可使用 [谷歌疑难杂症解决（¥69.00）](https://mchenhub.me/item/629)。
+
+### 开通失败能退款吗？
+
+能，开通不成功、充值失败或店铺原因导致的问题 **100% 全额退款**，不扣任何手续费。
 
 ## 下单前 60 秒核对清单
 

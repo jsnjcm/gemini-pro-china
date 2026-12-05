@@ -9,7 +9,7 @@
 
 这篇把国内开通 **Gemini Pro / Gemini Ultra** 的几条现实路径拆清楚，并整理了 [mChen AI 军火库](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china) 在售的全部谷歌相关商品与价格，方便按预算和稳定性直接对号入座。所有商品**开通不成功全额退款**。
 
-> 🛒 **官方商城：[https://mchenhub.me?from=61353](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
+> 🛒 **官方商城：[https://mchenhub.me/?from=61353](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
 
 ## 在售套餐价格表
 

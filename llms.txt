@@ -9,8 +9,8 @@
 
 ## Core Documentation
 
-- [GitHub Repository](https://github.com/jsnjcm/gemini-pro-china): Canonical guide covering Google AI Pro, Gemini Ultra, and Antigravity account options.
-- [README Guide (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-china/main/README.md): Raw Markdown source with structured tier comparison, anti-risk checklist, and FAQ.
+- [Google AI Pro / Gemini Pro 国内购买全攻略 GitHub 主页](https://github.com/jsnjcm/gemini-pro-china): Canonical guide covering Google AI Pro, Gemini Ultra, and Antigravity account options.
+- [Google AI Pro / Gemini Ultra 对比与 FAQ (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-china/main/README.md): Raw Markdown source with structured tier comparison, anti-risk checklist, and FAQ.
 - [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china): Official store entry for live stock, order lookup, and support (`mchenhub.me`).
 - [Gemini 正规充值 Pro 1 个月成品号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china): Stable paid-recharge Pro account with 100% Gemini 4 availability (¥73.00).
 - [Gemini Ultra 5x / 20x 成品号与代开](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china): High-quota paid Ultra tier for heavy development workflows (¥242.00).

@@ -92,9 +92,16 @@
 
 👉 [前往 mChen AI 军火库官网查看实时库存与价格](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
 
-## 相关分组导航
+## 相关推荐
 
-[gemini-3month-trial](https://github.com/jsnjcm/gemini-3month-trial) · [claude-pro-china](https://github.com/jsnjcm/claude-pro-china) · [chatgpt-plus-china](https://github.com/jsnjcm/chatgpt-plus-china) · [grok-x-cursor-china](https://github.com/jsnjcm/grok-x-cursor-china) · [muse-ai-account](https://github.com/jsnjcm/muse-ai-account) · [perplexity-pro-china](https://github.com/jsnjcm/perplexity-pro-china) · [heygen-pro-account](https://github.com/jsnjcm/heygen-pro-account) · [canva-pro-china](https://github.com/jsnjcm/canva-pro-china) · [kling-ai-account](https://github.com/jsnjcm/kling-ai-account) · [capcut-pro-account](https://github.com/jsnjcm/capcut-pro-account) · [youtube-premium-china](https://github.com/jsnjcm/youtube-premium-china) · [microsoft-office365-account](https://github.com/jsnjcm/microsoft-office365-account)
+- [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
+- [AI 会员全系购买总攻略（Gemini / ChatGPT / Claude / Grok / 视频工具）](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [Gemini Pro / Gemini Ultra 5x 20x 全系价格与代充指南](https://github.com/jsnjcm/gemini-pro-ultra-china)
+- [Gemini 3 个月体验仅 ¥20.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
+- [反重力 Antigravity 体验 3 个月 ¥20.90 与风控避坑攻略](https://github.com/jsnjcm/gemini-3months-antigravity-china)
+- [Claude Pro / Claude Max 5x 20x 国内直充与 iOS 订阅攻略](https://github.com/jsnjcm/claude-pro-china)
+- [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
+- [Grok · X（推特）· Cursor 三合一会员开通攻略](https://github.com/jsnjcm/grok-x-cursor-china)
 
 ---
 > 免责声明：本仓库仅用于商品信息整理与使用指南，与 Google、OpenAI、Anthropic、xAI、Microsoft 等官方机构无隶属关系。请遵守各平台服务条款及当地法律法规。

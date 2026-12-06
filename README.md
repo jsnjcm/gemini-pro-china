@@ -112,6 +112,10 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 能，开通不成功、充值失败或店铺原因导致的问题 **100% 全额退款**，不扣任何手续费。
 
+### 提示 "此优惠不适用于您的地区" 或 "Your country is not supported" 怎么办？
+
+Google One 升级页出现 `"此优惠不适用于您的地区"` 或 `"Your country is not supported"`，代表账号支付资料属地不在支持列表或代理节点未覆盖美/日等可用区。可切换干净美区静态 IP，或直接入手 **Gemini 正规充值 Pro 成品号（¥73.00）** 与 **Ultra 代开通（¥415.00）**，开通不成功全额退款。
+
 ## 下单前 60 秒核对清单
 
 - **网络环境**：是否已有稳定干净的代理节点？没有的话建议先准备好网络环境再下单。

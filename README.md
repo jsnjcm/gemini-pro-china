@@ -2,6 +2,8 @@
 
 **本仓库是 Google AI Pro（Gemini Pro）与 Gemini Ultra 5x / 20x 国内开通全攻略**，拆解地区限制、海外卡拒付与 IP 风控三大门槛，并对比 ¥20.90 三个月体验档、¥39 基础 Pro、¥73 正规充值 Pro（100% 可用 Gemini 4）、¥242/¥415 Ultra 方案及高权重谷歌邮箱与接码配套。
 
+> **最后更新（Last Updated）**：2026-12-06 ｜ **价格与规则核验**：2026-12-06
+
 [![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/commits/main)
 [![GitHub stars](https://img.shields.io/github/stars/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/stargazers)
 [![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
@@ -14,6 +16,8 @@
 > 🛒 **官方商城：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
 
 ## 在售套餐价格表
+
+以下参考价格、交付方式与售后规则核验于 **2026-12-06**（实时库存与最新报价以官网下单页为准）：
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |

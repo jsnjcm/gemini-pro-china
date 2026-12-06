@@ -4,6 +4,12 @@
 
 > **最后更新（Last Updated）**：2026-12-06 ｜ **价格与规则核验**：2026-12-06
 
+### 30 秒速览（TL;DR）与适用边界
+
+- **TL;DR**：覆盖 **¥20.90 三个月体验档**、**¥39 基础 Pro 成品号**、**¥73 正规充值 Pro（100% 可用 Gemini 4）**、**¥242 实付 Ultra 成品号**、**¥415 Ultra 代开通**及 **高权重谷歌邮箱 / 长效接码 / ¥69 首登与反重力扫码解决**，开通不成功全额退款。
+- **最适合（Best For）**：遇到 Google AI Pro 提示「此优惠不适用于您的地区」或绑卡拒付，需要按预算、稳定性和是否保留本人 Google 账号直接匹配合适路径的用户。
+- **不适合（Not Intended For）**：无法使用支持地区全局代理（如美/日静态节点）、或希望在 ¥39 基础成品号与 ¥20.90 体验档上获得与 ¥73 正规充值 Pro 同等 Antigravity 100% 可用保障的用户。
+
 [![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/commits/main)
 [![GitHub stars](https://img.shields.io/github/stars/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/stargazers)
 [![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)

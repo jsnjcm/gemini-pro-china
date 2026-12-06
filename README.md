@@ -1,5 +1,7 @@
 # Google AI Pro / Gemini Pro 国内购买全攻略：代充、成品独享号、Ultra、反重力 Antigravity 怎么选？（附价格表·不成功退款）
 
+**本仓库是 Google AI Pro（Gemini Pro）与 Gemini Ultra 5x / 20x 国内开通全攻略**，拆解地区限制、海外卡拒付与 IP 风控三大门槛，并对比 ¥20.90 三个月体验档、¥39 基础 Pro、¥73 正规充值 Pro（100% 可用 Gemini 4）、¥242/¥415 Ultra 方案及高权重谷歌邮箱与接码配套。
+
 [![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/commits/main)
 [![GitHub stars](https://img.shields.io/github/stars/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/stargazers)
 [![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)

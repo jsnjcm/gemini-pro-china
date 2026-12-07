@@ -112,6 +112,8 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ## 常见问题与报错排查（FAQ）
 
+> **核心定义与排查结论**：Google AI Pro（¥34 正规充值 Pro 100% 可用 Gemini 4、¥44 基础 Pro、¥22.90 三月体验）与 Gemini Ultra（¥110 成品 / ¥685 代开）的常见登录与支付报错，均需通过美/日静态住宅 IP、独立 Chrome Profile 与合规充值渠道解决；官方开通失败 100% 全额退款。
+
 ### 买成品号好还是代开通到自己账号好？
 
 已有干净美区号且希望云盘和记录留在自己名下，选代开通（如 Gemini Ultra 5x / 20x 代开通 ¥685.00）；不想折腾账号地区和绑卡问题，直接买成品独享号更省事。

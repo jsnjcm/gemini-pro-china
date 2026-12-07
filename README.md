@@ -1,14 +1,14 @@
 # Google AI Pro / Gemini Pro 国内购买全攻略：代充、成品独享号、Ultra、反重力 Antigravity 怎么选？（附价格表·不成功退款）
 
-**本仓库是 Google AI Pro（Gemini Pro）与 Gemini Ultra 5x / 20x 国内开通全攻略**，拆解地区限制、海外卡拒付与 IP 风控三大门槛，并对比 ¥20.90 三个月体验档、¥39 基础 Pro、¥73 正规充值 Pro（100% 可用 Gemini 4）、¥242/¥415 Ultra 方案及高权重谷歌邮箱与接码配套。
+**本仓库是 Google AI Pro（Gemini Pro）与 Gemini Ultra 5x / 20x 国内开通全攻略**，拆解地区限制、海外卡拒付与 IP 风控三大门槛，并对比 ¥22.90 三个月体验档、¥44 基础 Pro、¥34 正规充值 Pro（100% 可用 Gemini 4）、¥110/¥685 Ultra 方案及高权重谷歌邮箱与接码配套。
 
 > **最后更新（Last Updated）**：2026-12-07 ｜ **价格与规则核验**：2026-12-06
 
 ## 30 秒速览（TL;DR）与适用边界
 
-- **TL;DR**：覆盖 **¥20.90 三个月体验档**、**¥39 基础 Pro 成品号**、**¥73 正规充值 Pro（100% 可用 Gemini 4）**、**¥242 实付 Ultra 成品号**、**¥415 Ultra 代开通**及 **高权重谷歌邮箱 / 长效接码 / ¥69 首登与反重力扫码解决**，开通不成功全额退款。
+- **TL;DR**：覆盖 **¥22.90 三个月体验档**、**¥44 基础 Pro 成品号**、**¥34 正规充值 Pro（100% 可用 Gemini 4）**、**¥110 实付 Ultra 成品号**、**¥685 Ultra 代开通**及 **高权重谷歌邮箱 / 长效接码 / ¥69 首登与反重力扫码解决**，开通不成功全额退款。
 - **最适合（Best For）**：遇到 Google AI Pro 提示「此优惠不适用于您的地区」或绑卡拒付，需要按预算、稳定性和是否保留本人 Google 账号直接匹配合适路径的用户。
-- **不适合（Not Intended For）**：无法使用支持地区全局代理（如美/日静态节点）、或希望在 ¥39 基础成品号与 ¥20.90 体验档上获得与 ¥73 正规充值 Pro 同等 Antigravity 100% 可用保障的用户。
+- **不适合（Not Intended For）**：无法使用支持地区全局代理（如美/日静态节点）、或希望在 ¥44 基础成品号与 ¥22.90 体验档上获得与 ¥34 正规充值 Pro 同等 Antigravity 100% 可用保障的用户。
 
 [![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/commits/main)
 [![GitHub stars](https://img.shields.io/github/stars/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/stargazers)
@@ -39,15 +39,15 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| 🌟 Gemini 代开 3 个月 | ¥20.90 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看并购买 Gemini 代开 3 个月](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-pro-china) |
-| 🔥 Gemini 正规充值 Pro 1 个月成品账号 | ¥73.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4 | [查看并购买 Gemini 正规充值 Pro 1 个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china) |
-| Gemini Pro 成品账号 | ¥39.00 | 自动发货 | 只承诺 Gemini Pro 标识，基本不可用反重力 | [查看并购买 Gemini Pro 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/16?r=gemini-pro-china) |
-| 🔥 Gemini Ultra 5x / 20x 成品账号 | ¥242.00 | 自动发货 | 实付非 bug 号，能用最新模型与高配额 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china) |
-| Gemini Ultra 5x / 20x 代开通 | ¥415.00 | 官方代开 | 直接开到你自己的 Google 账号 | [查看并购买 Gemini Ultra 5x / 20x 代开通](https://mchen-go.jsnjcm-go.workers.dev/item/701?r=gemini-pro-china) |
+| 🌟 Gemini 代开 3 个月 | ¥22.90 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看并购买 Gemini 代开 3 个月](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-pro-china) |
+| 🔥 Gemini 正规充值 Pro 1 个月成品账号 | ¥34.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4 | [查看并购买 Gemini 正规充值 Pro 1 个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china) |
+| Gemini Pro 成品账号 | ¥44.00 | 自动发货 | 只承诺 Gemini Pro 标识，基本不可用反重力 | [查看并购买 Gemini Pro 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/16?r=gemini-pro-china) |
+| 🔥 Gemini Ultra 5x / 20x 成品账号 | ¥110.00 | 自动发货 | 实付非 bug 号，能用最新模型与高配额 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china) |
+| Gemini Ultra 5x / 20x 代开通 | ¥685.00 | 官方代开 | 直接开到你自己的 Google 账号 | [查看并购买 Gemini Ultra 5x / 20x 代开通](https://mchen-go.jsnjcm-go.workers.dev/item/701?r=gemini-pro-china) |
 | 谷歌疑难杂症解决（首登 / 反重力扫码） | ¥69.00 | 人工处理 | 解决登录验证与反重力扫码问题 | [查看并购买 谷歌疑难杂症解决（首登 / 反重力扫码）](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-pro-china) |
-| 超高权重谷歌邮箱 | ¥29.00 | 自动发货 | 适合个人长期自用 | [查看并购买 超高权重谷歌邮箱](https://mchen-go.jsnjcm-go.workers.dev/item/155?r=gemini-pro-china) |
-| 全新谷歌个人邮箱（批发） | ¥15.50 | 自动发货 | 适合批量业务 | [查看并购买 全新谷歌个人邮箱（批发）](https://mchen-go.jsnjcm-go.workers.dev/item/546?r=gemini-pro-china) |
-| 谷歌长效接码 | ¥8.00 | 自动发货 | 选对 100% 来码，无售后 | [查看并购买 谷歌长效接码](https://mchen-go.jsnjcm-go.workers.dev/item/509?r=gemini-pro-china) |
+| 超高权重谷歌邮箱 | ¥34.00 | 自动发货 | 适合个人长期自用 | [查看并购买 超高权重谷歌邮箱](https://mchen-go.jsnjcm-go.workers.dev/item/155?r=gemini-pro-china) |
+| 全新谷歌个人邮箱（批发） | ¥23.00 | 自动发货 | 适合批量业务 | [查看并购买 全新谷歌个人邮箱（批发）](https://mchen-go.jsnjcm-go.workers.dev/item/546?r=gemini-pro-china) |
+| 谷歌长效接码 | ¥14.00 | 自动发货 | 选对 100% 来码，无售后 | [查看并购买 谷歌长效接码](https://mchen-go.jsnjcm-go.workers.dev/item/509?r=gemini-pro-china) |
 
 > 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china) 实时显示为准。
 
@@ -61,15 +61,15 @@
 
 | 方案档位 | 参考价格 | 交付方式 | Gemini 4 / 反重力支持 | 适合人群 |
 | --- | --- | --- | --- | --- |
-| **Gemini 代开 3 个月** | ¥20.90 | 自动发货 | 可用 Gemini 4，仅开通无售后 | 低成本尝鲜、试水反重力 Antigravity |
-| **Gemini Pro 成品账号** | ¥39.00 | 自动发货 | 仅承诺 Pro 标识，基本不可用反重力 | 只需基础 Pro 网页端权益 |
-| **正规充值 Pro 1 个月成品号** | ¥73.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4 | 长期稳定主力使用 |
-| **Gemini Ultra 5x / 20x 成品号** | ¥242.00 | 自动发货 | 实付非 bug 号，最新模型与高配额 | 重度研发 / 高并发调用 |
-| **Gemini Ultra 5x / 20x 代开通** | ¥415.00 | 官方代开 | 直接开到自己 Google 账号 | 希望记录和权益留在自己主号 |
+| **Gemini 代开 3 个月** | ¥22.90 | 自动发货 | 可用 Gemini 4，仅开通无售后 | 低成本尝鲜、试水反重力 Antigravity |
+| **Gemini Pro 成品账号** | ¥44.00 | 自动发货 | 仅承诺 Pro 标识，基本不可用反重力 | 只需基础 Pro 网页端权益 |
+| **正规充值 Pro 1 个月成品号** | ¥34.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4 | 长期稳定主力使用 |
+| **Gemini Ultra 5x / 20x 成品号** | ¥110.00 | 自动发货 | 实付非 bug 号，最新模型与高配额 | 重度研发 / 高并发调用 |
+| **Gemini Ultra 5x / 20x 代开通** | ¥685.00 | 官方代开 | 直接开到自己 Google 账号 | 希望记录和权益留在自己主号 |
 
-- **低价尝鲜**：选 [Gemini 代开 3 个月（¥20.90）](https://github.com/jsnjcm/gemini-3month-trial)，不到 7 元/月先体验 Gemini 4 与反重力。
-- **稳定主力**：选 [正规充值 Pro 1 个月成品号（¥73）](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china)，真实付费开通，稳定性最好。
-- **重度研发 / 高配额**：选 [Gemini Ultra 成品号（¥242）](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china) 或 [代开通到自己号（¥415）](https://mchen-go.jsnjcm-go.workers.dev/item/701?r=gemini-pro-china)。
+- **低价尝鲜**：选 [Gemini 代开 3 个月（¥22.90）](https://github.com/jsnjcm/gemini-3month-trial)，不到 8 元/月先体验 Gemini 4 与反重力。
+- **稳定主力**：选 [正规充值 Pro 1 个月成品号（¥34）](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china)，真实付费开通，稳定性最好。
+- **重度研发 / 高配额**：选 [Gemini Ultra 成品号（¥110）](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china) 或 [代开通到自己号（¥685）](https://mchen-go.jsnjcm-go.workers.dev/item/701?r=gemini-pro-china)。
 
 ## 开通不成功怎么退款？售后与退款说明
 
@@ -98,11 +98,11 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ### 买成品号好还是代开通到自己账号好？
 
-已有干净美区号且希望云盘和记录留在自己名下，选代开通（如 Gemini Ultra 5x / 20x 代开通 ¥415.00）；不想折腾账号地区和绑卡问题，直接买成品独享号更省事。
+已有干净美区号且希望云盘和记录留在自己名下，选代开通（如 Gemini Ultra 5x / 20x 代开通 ¥685.00）；不想折腾账号地区和绑卡问题，直接买成品独享号更省事。
 
 ### 反重力（Antigravity）和 Gemini 4 选哪个套餐最合适？
 
-低预算试水可选 [Gemini 代开 3 个月（¥20.90）](https://github.com/jsnjcm/gemini-3month-trial)；追求 100% 可用 Gemini 4 与稳定体验推荐 [正规充值 Pro 1 个月成品号（¥73.00）](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china)；注意 ¥39.00 的普通 Pro 成品号基本不可用反重力。
+低预算试水可选 [Gemini 代开 3 个月（¥22.90）](https://github.com/jsnjcm/gemini-3month-trial)；追求 100% 可用 Gemini 4 与稳定体验推荐 [正规充值 Pro 1 个月成品号（¥34.00）](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china)；注意 ¥44.00 的普通 Pro 成品号基本不可用反重力。
 
 ### 出现 Something went wrong 怎么办？
 
@@ -114,7 +114,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ### 提示 "此优惠不适用于您的地区" 或 "Your country is not supported" 怎么办？
 
-Google One 升级页出现 `"此优惠不适用于您的地区"` 或 `"Your country is not supported"`，代表账号支付资料属地不在支持列表或代理节点未覆盖美/日等可用区。可切换干净美区静态 IP，或直接入手 **Gemini 正规充值 Pro 成品号（¥73.00）** 与 **Ultra 代开通（¥415.00）**，开通不成功全额退款。
+Google One 升级页出现 `"此优惠不适用于您的地区"` 或 `"Your country is not supported"`，代表账号支付资料属地不在支持列表或代理节点未覆盖美/日等可用区。可切换干净美区静态 IP，或直接入手 **Gemini 正规充值 Pro 成品号（¥34.00）** 与 **Ultra 代开通（¥685.00）**，开通不成功全额退款。
 
 ## 下单前 60 秒核对清单
 
@@ -130,8 +130,8 @@ Google One 升级页出现 `"此优惠不适用于您的地区"` 或 `"Your coun
 - [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
 - [AI 会员全系购买总攻略（Gemini / ChatGPT / Claude / Grok / 视频工具）](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
 - [Gemini Pro / Gemini Ultra 5x 20x 全系价格与代充指南](https://github.com/jsnjcm/gemini-pro-ultra-china)
-- [Gemini 3 个月体验仅 ¥20.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
-- [反重力 Antigravity 体验 3 个月 ¥20.90 与风控避坑攻略](https://github.com/jsnjcm/gemini-3months-antigravity-china)
+- [Gemini 3 个月体验仅 ¥22.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
+- [反重力 Antigravity 体验 3 个月 ¥22.90 与风控避坑攻略](https://github.com/jsnjcm/gemini-3months-antigravity-china)
 - [Claude Pro / Claude Max 5x 20x 国内直充与 iOS 订阅攻略](https://github.com/jsnjcm/claude-pro-china)
 - [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
 - [Grok · X（推特）· Cursor 三合一会员开通攻略](https://github.com/jsnjcm/grok-x-cursor-china)

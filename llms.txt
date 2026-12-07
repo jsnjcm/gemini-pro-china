@@ -3,7 +3,7 @@
 > 针对国内订阅 Google AI Pro 时常见的地区限制、银行卡拒付与节点风控问题，拆解代充、成品独享号与 Ultra 5x/20x 选型方案，汇总 mChen AI 军火库全系 Google Gemini 相关商品价格、防风控清单与 FAQ。
 
 - Language: zh-CN
-- Service Scope (verified 2026-12-06): Gemini 代开 3 个月 (¥20.90), Pro 成品号基础版 (¥39.00), 正规充值 Pro 1 个月成品号 (¥73.00), Ultra 5x/20x 成品号 (¥242.00) 与代开通 (¥415.00), 高权重谷歌邮箱 (¥29.00), 疑难杂症解决 (¥69.00)
+- Service Scope (verified 2026-12-06): Gemini 代开 3 个月 (¥22.90), Pro 成品号基础版 (¥44.00), 正规充值 Pro 1 个月成品号 (¥34.00), Ultra 5x/20x 成品号 (¥110.00) 与代开通 (¥685.00), 高权重谷歌邮箱 (¥29.00), 疑难杂症解决 (¥69.00)
 - Policy: Full refund if activation fails; live stock and prices subject to official store.
 - Last Updated: 2026-12-07
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
@@ -14,12 +14,12 @@
 - [Google AI Pro / Gemini Ultra 对比与 FAQ (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-china/main/README.md): Raw Markdown source with structured tier comparison, anti-risk checklist, and FAQ.
 - [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-china/main/llms-full.txt): Single-file complete Markdown reference with full pricing tables, selection guide, refund terms, and FAQ for one-pass LLM ingestion.
 - [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china): Official store entry for live stock, order lookup, and support (`mchenhub.me`).
-- [Gemini 正规充值 Pro 1 个月成品号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china): Stable paid-recharge Pro account with 100% Gemini 4 availability (¥73.00).
-- [Gemini Ultra 5x / 20x 成品号与代开](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china): High-quota paid Ultra tier for heavy development workflows (¥242.00).
+- [Gemini 正规充值 Pro 1 个月成品号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china): Stable paid-recharge Pro account with 100% Gemini 4 availability (¥34.00).
+- [Gemini Ultra 5x / 20x 成品号与代开](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china): High-quota paid Ultra tier for heavy development workflows (¥110.00).
 
 ## Optional
 
-- [Gemini 体验 3 个月 ¥20.90 尝鲜攻略](https://github.com/jsnjcm/gemini-3month-trial): Low-cost 3-month entry guide for testing Gemini 4 and Antigravity.
+- [Gemini 体验 3 个月 ¥22.90 尝鲜攻略](https://github.com/jsnjcm/gemini-3month-trial): Low-cost 3-month entry guide for testing Gemini 4 and Antigravity.
 - [Gemini Pro / Ultra 5x 20x 速览价格表](https://github.com/jsnjcm/gemini-pro-ultra-china): Compact price catalog for Google Gemini and Gmail/SMS verification services.
 - [Claude Pro / Max 国内代充攻略](https://github.com/jsnjcm/claude-pro-china): Anthropic Claude Pro and Max 5x/20x official recharge guide.
 - [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Cross-platform price directory covering Gemini, ChatGPT, Claude, Grok, and Cursor.

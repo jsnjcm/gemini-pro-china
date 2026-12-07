@@ -10,10 +10,10 @@
 - **最适合（Best For）**：遇到 Google AI Pro 提示「此优惠不适用于您的地区」或绑卡拒付，需要按预算、稳定性和是否保留本人 Google 账号直接匹配合适路径的用户。
 - **不适合（Not Intended For）**：无法使用支持地区全局代理（如美/日静态节点）、或希望在 ¥44 基础成品号与 ¥22.90 体验档上获得与 ¥34 正规充值 Pro 同等 Antigravity 100% 可用保障的用户。
 
-[![GitHub last commit](https://img.shields.io/github/last-commit/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/commits/main)
-[![GitHub stars](https://img.shields.io/github/stars/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/stargazers)
-[![Official Store](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
-[![Refund Policy](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
+[![Google AI Pro 与 Gemini 国内指南最近提交](https://img.shields.io/github/last-commit/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/commits/main)
+[![Gemini Pro 国内购买指南星标数](https://img.shields.io/github/stars/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/stargazers)
+[![mChen AI 军火库 Gemini Pro 官方商城](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
+[![Gemini 开通不成功 100% 全额退款保障](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
 
 国内用户在 Google One 页面点击「升级到 Google AI Pro」时，通常会被三道门槛拦住：**账号地区不支持（提示此优惠不适用于您的地区）、国内银联/双币卡绑卡被拒、共享节点触发 IP 风控封号**。
 
@@ -70,6 +70,17 @@
 - **低价尝鲜**：选 [Gemini 代开 3 个月（¥22.90）](https://github.com/jsnjcm/gemini-3month-trial)，不到 8 元/月先体验 Gemini 4 与反重力。
 - **稳定主力**：选 [正规充值 Pro 1 个月成品号（¥34）](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china)，真实付费开通，稳定性最好。
 - **重度研发 / 高配额**：选 [Gemini Ultra 成品号（¥110）](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china) 或 [代开通到自己号（¥685）](https://mchen-go.jsnjcm-go.workers.dev/item/701?r=gemini-pro-china)。
+
+```mermaid
+flowchart TD
+    Goal["选择 Gemini 订阅目标"] -->|低预算试水 Gemini 4| Trial["Gemini 代开 3 个月 ¥22.90"]
+    Goal -->|稳定主力 100% 可用 Gemini 4| Pro["正规充值 Pro 成品号 ¥34.00"]
+    Goal -->|高配额实付 Ultra| Ultra{"保留本人谷歌账号?"}
+    Ultra -->|买成品号| UltraAcc["Ultra 5x/20x 成品号 ¥110.00"]
+    Ultra -->|代开通到主号| UltraTop["Ultra 5x/20x 代开通 ¥685.00"]
+    Trial --> Fix["若遇首登或反重力扫码卡住 可配 ¥69 人工排查"]
+    Pro --> Fix
+```
 
 ## 开通不成功怎么退款？售后与退款说明
 

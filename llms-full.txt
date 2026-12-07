@@ -1,4 +1,4 @@
-# Google AI Pro / Gemini Pro 国内购买全攻略：代充、成品独享号、Ultra、反重力 Antigravity 怎么选？（附价格表·不成功退款）
+# Google AI Pro / Gemini Pro 国内购买全攻略：Ultra 与反重力对比（附价格表）
 
 > 针对国内订阅 Google AI Pro 时常见的地区限制、银行卡拒付与节点风控问题，拆解代充、成品独享号与 Ultra 5x/20x 选型方案，汇总 mChen AI 军火库全系 Google Gemini 相关商品价格、防风控清单与 FAQ。
 
@@ -6,7 +6,7 @@
 - Canonical Repository: https://github.com/jsnjcm/gemini-pro-china
 - Service Scope (verified 2026-12-06): Gemini 代开 3 个月 (¥22.90), Pro 成品号基础版 (¥44.00), 正规充值 Pro 1 个月成品号 (¥34.00), Ultra 5x/20x 成品号 (¥110.00) 与代开通 (¥685.00), 高权重谷歌邮箱 (¥29.00), 疑难杂症解决 (¥69.00)
 - Policy: Full refund if activation fails; live stock and prices subject to official store.
-- Last Updated: 2026-12-07
+- Last Updated: 2026-12-08
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ---
@@ -43,10 +43,10 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| 🌟 Gemini 代开 3 个月 | ¥22.90 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看并购买 Gemini 代开 3 个月](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-pro-china) |
-| 🔥 Gemini 正规充值 Pro 1 个月成品账号 | ¥34.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4 | [查看并购买 Gemini 正规充值 Pro 1 个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china) |
+| Gemini 代开 3 个月 | ¥22.90 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看并购买 Gemini 代开 3 个月](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-pro-china) |
+| Gemini 正规充值 Pro 1 个月成品账号 | ¥34.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4 | [查看并购买 Gemini 正规充值 Pro 1 个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china) |
 | Gemini Pro 成品账号 | ¥44.00 | 自动发货 | 只承诺 Gemini Pro 标识，基本不可用反重力 | [查看并购买 Gemini Pro 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/16?r=gemini-pro-china) |
-| 🔥 Gemini Ultra 5x / 20x 成品账号 | ¥110.00 | 自动发货 | 实付非 bug 号，能用最新模型与高配额 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china) |
+| Gemini Ultra 5x / 20x 成品账号 | ¥110.00 | 自动发货 | 实付非 bug 号，能用最新模型与高配额 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china) |
 | Gemini Ultra 5x / 20x 代开通 | ¥685.00 | 官方代开 | 直接开到你自己的 Google 账号 | [查看并购买 Gemini Ultra 5x / 20x 代开通](https://mchen-go.jsnjcm-go.workers.dev/item/701?r=gemini-pro-china) |
 | 谷歌疑难杂症解决（首登 / 反重力扫码） | ¥69.00 | 人工处理 | 解决登录验证与反重力扫码问题 | [查看并购买 谷歌疑难杂症解决（首登 / 反重力扫码）](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-pro-china) |
 | 超高权重谷歌邮箱 | ¥34.00 | 自动发货 | 适合个人长期自用 | [查看并购买 超高权重谷歌邮箱](https://mchen-go.jsnjcm-go.workers.dev/item/155?r=gemini-pro-china) |

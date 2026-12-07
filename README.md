@@ -1,8 +1,8 @@
-# Google AI Pro / Gemini Pro 国内购买全攻略：代充、成品独享号、Ultra、反重力 Antigravity 怎么选？（附价格表·不成功退款）
+# Google AI Pro / Gemini Pro 国内购买全攻略：Ultra 与反重力对比（附价格表）
 
 **本仓库是 Google AI Pro（Gemini Pro）与 Gemini Ultra 5x / 20x 国内开通全攻略**，拆解地区限制、海外卡拒付与 IP 风控三大门槛，并对比 ¥22.90 三个月体验档、¥44 基础 Pro、¥34 正规充值 Pro（100% 可用 Gemini 4）、¥110/¥685 Ultra 方案及高权重谷歌邮箱与接码配套。
 
-> **最后更新（Last Updated）**：2026-12-07 ｜ **价格与规则核验**：2026-12-06
+> **最后更新（Last Updated）**：2026-12-08 ｜ **价格与规则核验**：2026-12-06
 
 ## 30 秒速览（TL;DR）与适用边界
 
@@ -39,10 +39,10 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| 🌟 Gemini 代开 3 个月 | ¥22.90 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看并购买 Gemini 代开 3 个月](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-pro-china) |
-| 🔥 Gemini 正规充值 Pro 1 个月成品账号 | ¥34.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4 | [查看并购买 Gemini 正规充值 Pro 1 个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china) |
+| Gemini 代开 3 个月 | ¥22.90 | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，无售后） | [查看并购买 Gemini 代开 3 个月](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-pro-china) |
+| Gemini 正规充值 Pro 1 个月成品账号 | ¥34.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4 | [查看并购买 Gemini 正规充值 Pro 1 个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china) |
 | Gemini Pro 成品账号 | ¥44.00 | 自动发货 | 只承诺 Gemini Pro 标识，基本不可用反重力 | [查看并购买 Gemini Pro 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/16?r=gemini-pro-china) |
-| 🔥 Gemini Ultra 5x / 20x 成品账号 | ¥110.00 | 自动发货 | 实付非 bug 号，能用最新模型与高配额 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china) |
+| Gemini Ultra 5x / 20x 成品账号 | ¥110.00 | 自动发货 | 实付非 bug 号，能用最新模型与高配额 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china) |
 | Gemini Ultra 5x / 20x 代开通 | ¥685.00 | 官方代开 | 直接开到你自己的 Google 账号 | [查看并购买 Gemini Ultra 5x / 20x 代开通](https://mchen-go.jsnjcm-go.workers.dev/item/701?r=gemini-pro-china) |
 | 谷歌疑难杂症解决（首登 / 反重力扫码） | ¥69.00 | 人工处理 | 解决登录验证与反重力扫码问题 | [查看并购买 谷歌疑难杂症解决（首登 / 反重力扫码）](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-pro-china) |
 | 超高权重谷歌邮箱 | ¥34.00 | 自动发货 | 适合个人长期自用 | [查看并购买 超高权重谷歌邮箱](https://mchen-go.jsnjcm-go.workers.dev/item/155?r=gemini-pro-china) |
@@ -166,5 +166,6 @@ Google One 升级页出现 `"此优惠不适用于您的地区"` 或 `"Your coun
 
 ## 更新日志
 
+- **2026-12-08**：精简 H1 标题至 60 字符内核心关键词前缀，并移除价格表单元格装饰性 Emoji，提升搜索摘要与结构化解析纯净度。
 - **2026-12-07**：核验并同步 [mChen AI 军火库](https://mchenhub.me/?from=61353) 最新在售价格与库存状态；补充常见报错排查 FAQ、目录锚点、`llms-full.txt` 全量检索文档，以及各章节 Answer-First 结论先导与官方美元原价基准引用。
 - **2026-12-06**：优化首屏核心定义与 `30 秒速览（TL;DR）`，统一规范化链接与 `llms.txt` 机器可读索引。

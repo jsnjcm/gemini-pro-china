@@ -4,7 +4,7 @@
 
 ## Repository Scope & Canonical Links
 
-- **Scope**: Google AI Pro (Gemini Pro) and Gemini Ultra 5x/20x selection guide comparing ¥22.90 trial, ¥34 official-recharge Pro, ¥44 basic Pro, ¥110/¥685 Ultra, and Google email/SMS tools.
+- **Scope**: Google AI Pro (Gemini Pro) and Gemini Ultra 5x/20x selection guide comparing ¥22.90 trial, ¥34 official-recharge Pro, ¥44 basic Pro, ¥110/¥737 Ultra, and Google email/SMS tools.
 - **Canonical Repository**: `https://github.com/jsnjcm/gemini-pro-china`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china (`mchenhub.me`)
 - **Last Verified**: `2026-12-08`
@@ -14,7 +14,7 @@
 - Gemini 代开 3 个月: ¥22.90 (仅开通无售后, 可用 Gemini 4)
 - Gemini 正规充值 Pro 1 个月成品账号: ¥34.00 (本店唯一 100% 可用 Gemini 4)
 - Gemini Pro 成品账号（基础版）: ¥44.00 (仅承诺 Gemini Pro 标识, 基本不可用反重力)
-- Gemini Ultra 5x / 20x: 成品号 ¥110.00 (实付非 bug 号) | 官方代开通 ¥685.00
+- Gemini Ultra 5x / 20x: 成品号 ¥110.00 (实付非 bug 号) | 官方代开通 ¥737.00
 - 配套工具: 谷歌疑难杂症解决 ¥69.00 | 超高权重谷歌邮箱 ¥34.00 | 全新谷歌个人邮箱 ¥23.00 | 谷歌长效接码 ¥14.00 (无售后)
 - Official activation failure gets 100% full refund.
 

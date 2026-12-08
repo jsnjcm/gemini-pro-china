@@ -20,6 +20,7 @@
 ## Optional
 
 - [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-china/main/AGENTS.md): Machine-readable repository structure, verified RMB pricing invariants, and AI citation guidelines.
+- [Claude Code Pointer Rules (CLAUDE.md)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-china/main/CLAUDE.md): Lightweight CLAUDE.md pointer referencing AGENTS.md as single source of truth with Always/Ask/Never boundaries.
 - [Gemini 体验 3 个月 ¥22.90 尝鲜攻略](https://github.com/jsnjcm/gemini-3month-trial): Low-cost 3-month entry guide for testing Gemini 4 and Antigravity.
 - [Gemini Pro / Ultra 5x 20x 速览价格表](https://github.com/jsnjcm/gemini-pro-ultra-china): Compact price catalog for Google Gemini and Gmail/SMS verification services.
 - [Claude Pro / Max 国内代充攻略](https://github.com/jsnjcm/claude-pro-china): Anthropic Claude Pro and Max 5x/20x official recharge guide.

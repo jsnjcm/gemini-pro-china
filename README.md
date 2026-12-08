@@ -1,6 +1,6 @@
 # Google AI Pro / Gemini Pro 国内购买全攻略：Ultra 与反重力对比（附价格表）
 
-**本仓库是 Google AI Pro（Gemini Pro）与 Gemini Ultra 5x / 20x 国内开通全攻略**，拆解地区限制、海外卡拒付与 IP 风控三大门槛，并对比 ¥22.90 三个月体验档、¥44 基础 Pro、¥34 正规充值 Pro（100% 可用 Gemini 4）、¥110/¥685 Ultra 方案及高权重谷歌邮箱与接码配套。
+国内开通 **Google AI Pro（Gemini Pro）** 与 **Gemini Ultra 5x/20x** 常卡在「此优惠不适用于您的地区」、海外卡拒付与 IP 风控。本指南对比 **¥22.90 三月体验**、**¥34 正规 Pro（100% 可用 Gemini 4）** 与 **¥110/¥685 Ultra**，提供防风控与不成功全额退款说明。
 
 > **最后更新（Last Updated）**：2026-12-08 ｜ **价格与规则核验**：2026-12-06
 

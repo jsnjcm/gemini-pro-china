@@ -5,7 +5,7 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-06): Gemini 代开 3 个月 (¥22.90), Pro 成品号基础版 (¥44.00), 正规充值 Pro 1 个月成品号 (¥34.00), Ultra 5x/20x 成品号 (¥110.00) 与代开通 (¥737.00), 高权重谷歌邮箱 (¥29.00), 疑难杂症解决 (¥69.00)
 - Policy: Full refund if activation fails; live stock and prices subject to official store.
-- Last Updated: 2026-12-08
+- Last Updated: 2026-12-09
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
 
 ## Core Documentation

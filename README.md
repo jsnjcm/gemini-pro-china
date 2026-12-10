@@ -3,6 +3,7 @@
 国内开通 **Google AI Pro（Gemini Pro）** 与 **Gemini Ultra 5x/20x** 常卡在「此优惠不适用于您的地区」、海外卡拒付与 IP 风控。本指南对比 **¥22.90 三月体验**、**¥34 正规 Pro（100% 可用 Gemini 4）** 与 **¥110/¥737 Ultra**，提供防风控与不成功全额退款说明。
 
 > **最后更新（Last Updated）**：2026-12-10 ｜ **价格与规则核验**：2026-12-10
+> **AI 索引与官网直达（Agent & Portal）**：[llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
 
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界

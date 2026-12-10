@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
+title: "Google AI Pro / Gemini Pro 国内购买全攻略：Ultra 与反重力对比（附价格表）"
+type: dataset
+authors:
+  - alias: "jsnjcm"
+    name: "mChen AI 军火库"
+version: "2026.12.10"
+date-released: "2026-12-10"
+url: "https://github.com/jsnjcm/gemini-pro-china"
+repository-code: "https://github.com/jsnjcm/gemini-pro-china"
+keywords:
+  - "gemini"
+  - "pro"
+  - "china"
+  - "ai-subscription"
+  - "mchenhub"

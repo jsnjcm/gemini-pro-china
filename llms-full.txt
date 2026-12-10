@@ -123,6 +123,8 @@ flowchart TD
 4. **首登勿急于大改风控敏感信息**：新购高权重邮箱或 Gemini 成品号首次登录后，先稳定使用 24–48 小时再按商品说明修改密码与辅助邮箱，避免瞬间异地改密触发扫码锁号。
 5. **第一时间核验 Gemini 4 与云盘状态**：打开 `gemini.google.com` 确认 Pro / Ultra 标识及对应模型权限，如遇首登验证或反重力扫码阻碍，及时联系客服或搭配 ¥69 人工排查服务。
 
+**代理出口自检**：在登录 **Google AI Pro / Gemini Ultra** 或运行 **Antigravity** 前，运行下方 `curl` 命令可核验出口 IP、国家代码与 WARP 状态；预期输出应固定为 `loc=US` 或 `loc=JP` 等可用区且 `warp=off`，降低 Google 信任链校验失败或 `Something went wrong` 报错概率。
+
 ```bash
 # 登录 Google AI Pro / Antigravity 前，确认静态节点与国家代码（如 loc=US）
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
@@ -199,6 +201,7 @@ Google One 升级页出现 `"此优惠不适用于您的地区"` 或 `"Your coun
 <a id="changelog"></a>
 ## 更新日志
 
+- **2026-12-10（代码块意图与输出说明补全）**：在所有终端 `curl` 诊断代码块前补充自然语言意图说明与 `loc=` / `warp=off` 预期输出解读，提升 RAG 与 AI 检索的代码块上下文匹配精度。
 - **2026-12-10（头部索引闭环与兼容矩阵）**：在页头补充 `llms.txt`、`llms-full.txt`、`AGENTS.md` 与官网商城直达导航，并新增平台、客户端与代理网络环境兼容矩阵（`#compatibility`）及目录锚点。
 - **2026-12-10**：为高频中英双语核心章节补充稳定 ASCII `<a id="..."></a>` 锚点（`#tldr`、`#pricing`、`#toc`、`#faq`、`#related`、`#changelog`），提升外部深度链接与 AI 引用稳定性。
 - **2026-12-10（多源时间戳对齐与目录锚点校验）**：完成 `README.md`、`llms.txt`、`llms-full.txt` 与 `AGENTS.md` 核验时间戳同步至 `2026-12-10`，并通过离线 GitHub-slugger 校验全部 `## 目录` 锚点零断链。

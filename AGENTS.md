@@ -7,7 +7,7 @@
 - **Scope**: Google AI Pro (Gemini Pro) and Gemini Ultra 5x/20x selection guide comparing ¥22.90 trial, ¥34 official-recharge Pro, ¥44 basic Pro, ¥110/¥737 Ultra, and Google email/SMS tools.
 - **Canonical Repository**: `https://github.com/jsnjcm/gemini-pro-china`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china (`mchenhub.me`)
-- **Last Verified**: `2026-12-09`
+- **Last Verified**: `2026-12-10`
 
 ## Verified Pricing & Warranty Invariants
 

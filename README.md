@@ -54,15 +54,16 @@
 - [Gemini Pro 代充、成品号和 Ultra 怎么选？结构化对比](#gemini-pro-代充成品号和-ultra-怎么选结构化对比)
 - [开通不成功怎么退款？售后与退款说明](#开通不成功怎么退款售后与退款说明)
 - [Google AI 账号怎么防风控？到手后的避坑清单](#google-ai-账号怎么防风控到手后的避坑清单)
+- [Google AI Pro / Gemini Ultra 支持哪些端与网络环境？兼容矩阵](#google-ai-pro--gemini-ultra-支持哪些端与网络环境兼容矩阵)
 - [常见问题与报错排查（FAQ）](#常见问题与报错排查faq)
 - [下单前 60 秒核对清单](#下单前-60-秒核对清单)
 - [相关推荐](#相关推荐)
+- [更新日志](#更新日志)
 
 [![Google AI Pro 与 Gemini 国内指南最近提交](https://img.shields.io/github/last-commit/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/commits/main)
 [![Gemini Pro 国内购买指南星标数](https://img.shields.io/github/stars/jsnjcm/gemini-pro-china?style=flat-square)](https://github.com/jsnjcm/gemini-pro-china/stargazers)
 [![mChen AI 军火库 Gemini Pro 官方商城](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
 [![Gemini 开通不成功 100% 全额退款保障](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
-- [更新日志](#更新日志)
 
 ## 国内直订 Google AI Pro 卡在哪？
 
@@ -123,6 +124,19 @@ flowchart TD
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ```
 
+<a id="compatibility"></a>
+## Google AI Pro / Gemini Ultra 支持哪些端与网络环境？兼容矩阵
+
+Google AI 订阅体系对账号权重、付款地区与代理出口一致性较敏感；下表汇总各档位 **Gemini Pro / Ultra** 与配套工具的兼容边界：
+
+| 适用产品 / 档位 | 支持平台与客户端 | 推荐网络与账号环境 | 核心兼容与质保说明 |
+| --- | --- | --- | --- |
+| Gemini 正规充值 Pro 1 个月成品账号（¥34.00） | Gemini Web、Gemini 4 模型、Antigravity / NotebookLM | 美/日独享静态住宅 IP（全局代理）+ 独立 Chrome Profile | 本店唯一 100% 可用 Gemini 4 稳定档位 |
+| Gemini 代开 3 个月（¥22.90） | Gemini Web、Gemini 4、Antigravity 体验 | 受支持地区（US/JP）静态全局代理，禁止免费跳区节点 | 低成本尝鲜，仅负责开通无后续售后 |
+| Gemini Pro 成品账号基础版（¥44.00） | 基础 Gemini Pro Web 标识与日常对话（基本不可用反重力） | 美/日稳定海外静态代理 | 适合仅需基础 Pro 权益与常规问答 |
+| Gemini Ultra 5x / 20x（¥110 成品 / ¥737 代开） | 高配额 Gemini 4、Deep Research 与长上下文科研 | 干净静态住宅 IP（登录前用 `cdn-cgi/trace` 自检出口） | 实付非 Bug 号或代充本人高权重账号 |
+| 谷歌邮箱与验证配套（¥14–¥69） | 高权重邮箱 ¥34、全新邮箱 ¥23、长效接码 ¥14、扫码排查 ¥69 | 登录与接码环境保持同一海外地区 | 解决新号风控、短信验证与首登扫码拦截 |
+
 <a id="faq"></a>
 ## 常见问题与报错排查（FAQ）
 
@@ -181,6 +195,7 @@ Google One 升级页出现 `"此优惠不适用于您的地区"` 或 `"Your coun
 <a id="changelog"></a>
 ## 更新日志
 
+- **2026-12-10（头部索引闭环与兼容矩阵）**：在页头补充 `llms.txt`、`llms-full.txt`、`AGENTS.md` 与官网商城直达导航，并新增平台、客户端与代理网络环境兼容矩阵（`#compatibility`）及目录锚点。
 - **2026-12-10**：为高频中英双语核心章节补充稳定 ASCII `<a id="..."></a>` 锚点（`#tldr`、`#pricing`、`#toc`、`#faq`、`#related`、`#changelog`），提升外部深度链接与 AI 引用稳定性。
 - **2026-12-10（多源时间戳对齐与目录锚点校验）**：完成 `README.md`、`llms.txt`、`llms-full.txt` 与 `AGENTS.md` 核验时间戳同步至 `2026-12-10`，并通过离线 GitHub-slugger 校验全部 `## 目录` 锚点零断链。
 - **2026-12-10（正文语境内链升级）**：在核心选型对比与使用说明正文中自然嵌入同生态关联仓库上下文内链，提升正文语义关联度并避免仅依赖文末相关推荐列表。

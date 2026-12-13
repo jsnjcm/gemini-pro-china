@@ -1,12 +1,12 @@
 # Google AI Pro / Gemini Pro 国内购买全攻略：Ultra 与反重力对比（附价格表）
 
-> 国内开通 Google AI Pro（Gemini Pro）与 Gemini Ultra 5x/20x 常卡在「此优惠不适用于您的地区」、海外卡拒付与 IP 风控。本指南对比 ¥22.90 三月体验、¥34 正规 Pro（100% 可用 Gemini 4）与 ¥110/¥737 Ultra，提供防风控与不成功全额退款说明。
+> 国内开通 Google AI Pro（Gemini Pro）与 Gemini Ultra 5x/20x 常卡在「此优惠不适用于您的地区」、海外卡拒付与 IP 风控。本指南对比 ¥22.90 三月体验、¥54 正规 Pro（100% 可用 Gemini 4）与 ¥366/¥661 Ultra，提供防风控与不成功全额退款说明。
 
 - Language: zh-CN
-- Service Scope (verified 2026-12-10): Gemini 代开 3 个月 (¥22.90), Pro 成品号基础版 (¥44.00), 正规充值 Pro 1 个月成品号 (¥34.00), Ultra 5x/20x 成品号 (¥110.00) 与代开通 (¥737.00), 高权重谷歌邮箱 (¥29.00), 疑难杂症解决 (¥69.00)
+- Service Scope (verified 2026-12-13): Gemini 代开 3 个月 (¥22.90), Pro 成品号基础版 (¥44.00), 正规充值 Pro 1 个月成品号 (¥54.00), Ultra 5x/20x 成品号 (¥366.00) 与代开通 (¥661.00), 高权重谷歌邮箱 (¥25.00), 疑难杂症解决 (¥44.50)
 - Policy: Full refund if activation fails; live stock and prices subject to official store.
 - Last Updated: 2026-12-13
-- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-10
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-13
 
 ## Core Documentation
 
@@ -14,8 +14,8 @@
 - [Google AI Pro / Gemini Ultra 对比与 FAQ (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-china/main/README.md): Raw Markdown source with structured tier comparison, anti-risk checklist, and FAQ.
 - [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-china/main/llms-full.txt): Single-file complete Markdown reference with full pricing tables, selection guide, refund terms, and FAQ for one-pass LLM ingestion.
 - [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china): Official store entry for live stock, order lookup, and support (`mchenhub.me`).
-- [Gemini 正规充值 Pro 1 个月成品号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china): Stable paid-recharge Pro account with 100% Gemini 4 availability (¥34.00).
-- [Gemini Ultra 5x / 20x 成品号与代开](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china): High-quota paid Ultra tier for heavy development workflows (¥110.00).
+- [Gemini 正规充值 Pro 1 个月成品号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china): Stable paid-recharge Pro account with 100% Gemini 4 availability (¥54.00).
+- [Gemini Ultra 5x / 20x 成品号与代开](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china): High-quota paid Ultra tier for heavy development workflows (¥366.00).
 
 ## Optional
 

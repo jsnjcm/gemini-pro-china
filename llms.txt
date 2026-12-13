@@ -28,3 +28,4 @@
 - [Claude Pro / Max 国内代充攻略](https://github.com/jsnjcm/claude-pro-china): Anthropic Claude Pro and Max 5x/20x official recharge guide.
 - [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Cross-platform price directory covering Gemini, ChatGPT, Claude, Grok, and Cursor.
 - [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI subscription guides.
+- [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/gemini-pro-china): Token-ready full-repository Markdown digest for ChatGPT, Claude, and Cursor.

@@ -25,15 +25,15 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
-| Gemini 3-Month Trial | **¥22.90** | Auto-Delivery | Supports Gemini 4; activation-only (no post-activation warranty) | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-pro-china) |
-| Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | Only tier guaranteed 100% compatible with Gemini 4 | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china) |
-| Gemini Pro Basic Account | **¥44.00** | Auto-Delivery | Carries Gemini Pro badge; Antigravity generally unavailable | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/16?r=gemini-pro-china) |
-| Gemini Ultra 5x / 20x Dedicated Account | **¥366.00** | Auto-Delivery | Legitimately paid non-bug account; latest models & ultra-high quota | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china) |
-| Gemini Ultra 5x / 20x Personal Activation | **¥661.00** | Official Activation | Activated directly on your own Google account | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/701?r=gemini-pro-china) |
-| Google Login / Antigravity QR Fix | **¥44.50** | Manual Service | Resolves login verification and Antigravity QR stalls | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-pro-china) |
-| High-Trust Aged Gmail Account | **¥25.00** | Auto-Delivery | High-trust aged Google account for long-term personal use | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/155?r=gemini-pro-china) |
-| Fresh Personal Gmail (Wholesale) | **¥15.50** | Auto-Delivery | Bulk/wholesale ready (down to ¥5.5 in volume) | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/546?r=gemini-pro-china) |
-| Google Long-Term SMS Verification | **¥13.00** | Auto-Delivery | 100% SMS arrival with matching region; no post-use warranty | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/509?r=gemini-pro-china) |
+| Gemini 3-Month Trial | **¥22.90** | Auto-Delivery | Supports Gemini 4; activation-only (no post-activation warranty) | [Order Gemini 3-Month Trial](https://mchen-go.jsnjcm-go.workers.dev/item/564?r=gemini-pro-china) |
+| Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | Only tier guaranteed 100% compatible with Gemini 4 | [Order Gemini Official-Paid Pro 1-Month Account](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china) |
+| Gemini Pro Basic Account | **¥44.00** | Auto-Delivery | Carries Gemini Pro badge; Antigravity generally unavailable | [Order Gemini Pro Basic Account](https://mchen-go.jsnjcm-go.workers.dev/item/16?r=gemini-pro-china) |
+| Gemini Ultra 5x / 20x Dedicated Account | **¥366.00** | Auto-Delivery | Legitimately paid non-bug account; latest models & ultra-high quota | [Order Gemini Ultra 5x / 20x Dedicated Account](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china) |
+| Gemini Ultra 5x / 20x Personal Activation | **¥661.00** | Official Activation | Activated directly on your own Google account | [Order Gemini Ultra 5x / 20x Personal Activation](https://mchen-go.jsnjcm-go.workers.dev/item/701?r=gemini-pro-china) |
+| Google Login / Antigravity QR Fix | **¥44.50** | Manual Service | Resolves login verification and Antigravity QR stalls | [Order Google Login / Antigravity QR Fix](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-pro-china) |
+| High-Trust Aged Gmail Account | **¥25.00** | Auto-Delivery | High-trust aged Google account for long-term personal use | [Order High-Trust Aged Gmail Account](https://mchen-go.jsnjcm-go.workers.dev/item/155?r=gemini-pro-china) |
+| Fresh Personal Gmail (Wholesale) | **¥15.50** | Auto-Delivery | Bulk/wholesale ready (down to ¥5.5 in volume) | [Order Fresh Personal Gmail](https://mchen-go.jsnjcm-go.workers.dev/item/546?r=gemini-pro-china) |
+| Google Long-Term SMS Verification | **¥13.00** | Auto-Delivery | 100% SMS arrival with matching region; no post-use warranty | [Order Google Long-Term SMS Verification](https://mchen-go.jsnjcm-go.workers.dev/item/509?r=gemini-pro-china) |
 
 ### Official USD Benchmarks & Savings
 

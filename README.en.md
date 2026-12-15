@@ -1,7 +1,7 @@
 # Google AI Pro, Gemini Pro & Ultra China Purchase Guide (Gemini 4)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-15T19:55:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
 
 Overcome Google region locks (`This offer is not available in your country`) and foreign card declines. Compare **Gemini 3-Month Trial (¥22.90)**, **Official-Paid Pro 1-Month Account (¥54.00, 100% Gemini 4 compatible)**, **Basic Pro Account (¥44.00)**, **Paid Ultra 5x/20x (¥366.00 account / ¥661.00 personal activation)**, and Google aged Gmail/SMS tools, with **100% full refunds** on activation failure.
@@ -39,6 +39,32 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 - **Google AI Pro ($19.99/mo)**: **¥54.00** official-paid Pro saves ~63% while guaranteeing Gemini 4 access.
 - **Google AI Ultra ($249.99/mo)**: **¥366.00** dedicated account or **¥661.00** personal activation saves 63%–80%.
+
+<a id="comparison"></a>
+## Gemini 3-Month Trial (¥22.90) vs Official Pro (¥54) vs Ultra (¥366 / ¥661)
+
+Test **Gemini 4** and **Antigravity** on a budget with the **¥22.90 3-Month Trial**, lock in guaranteed daily stability with **Official-Paid Gemini Pro (¥54.00)**, or scale up to **Gemini Ultra 5x/20x** via **Dedicated Account (¥366.00)** or **Personal Activation (¥661.00)** to retain your own Google history.
+
+| Tier / SKU | Reference Price | Delivery | Gemini 4 / Antigravity Support | Best-Fit Scenario |
+| --- | --- | --- | --- | --- |
+| **Gemini 3-Month Trial** | **¥22.90** | Auto-Delivery | Supports Gemini 4; activation-only | Low-cost 3-month Antigravity & Gemini 4 trial |
+| **Gemini Pro Basic Account** | **¥44.00** | Auto-Delivery | Basic Pro badge; Antigravity generally unavailable | Basic Pro web chat only |
+| **Gemini Official-Paid Pro (1-Mo)** | **¥54.00** | Auto-Delivery | **100% compatible with Gemini 4** | Reliable daily production & Antigravity stability |
+| **Gemini Ultra 5x/20x Account** | **¥366.00** | Auto-Delivery | Legit paid non-bug Ultra quotas | Heavy R&D, Deep Research & high concurrency |
+| **Gemini Ultra 5x/20x Personal** | **¥661.00** | Official Activation | Activated on your own Google account | Keeping Drive, Gemini & project history intact |
+
+<a id="compatibility"></a>
+## Google AI Pro & Gemini Ultra Compatibility Matrix
+
+Google AI subscriptions validate account trust, region alignment, and proxy IP consistency. Check the client surface and companion account-recovery options below before ordering.
+
+| Product / Tier | Supported Clients & Services | Recommended Network & Account Setup | Key Compatibility & Warranty Note |
+| --- | --- | --- | --- |
+| **Official-Paid Pro Account (¥54.00)** | Gemini Web, Gemini 4, Antigravity IDE, NotebookLM | Dedicated US/JP static residential IP (Global) + isolated Chrome profile | Only tier guaranteed 100% compatible with Gemini 4 |
+| **Gemini 3-Month Trial (¥22.90)** | Gemini Web, Gemini 4, Antigravity trial | Supported static exit (US/JP); never use free rotating proxies | Activation-only warranty; 100% refund if activation fails |
+| **Gemini Pro Basic (¥44.00)** | Basic Gemini Pro web chat | Stable US/JP static overseas proxy | Intended for general Pro web chat without Antigravity |
+| **Gemini Ultra (¥366 / ¥661)** | High-quota Gemini 4, Deep Research, long-context coding | Clean static residential IP (`cdn-cgi/trace` verified before login) | Legit paid non-bug account or personal account activation |
+| **Gmail & Verification Add-ons (¥13–¥44.50)** | Aged Gmail (¥25), Fresh Gmail (¥15.50), SMS (¥13), QR Fix (¥44.50) | Keep login IP aligned with SMS verification country | Prevents new-account locks & resolves Antigravity QR stalls |
 
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify

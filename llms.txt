@@ -5,8 +5,8 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-14): Gemini 代开 3 个月 (¥22.90), Pro 成品号基础版 (¥44.00), 正规充值 Pro 1 个月成品号 (¥54.00), Ultra 5x/20x 成品号 (¥366.00) 与代开通 (¥661.00), 高权重谷歌邮箱 (¥25.00), 疑难杂症解决 (¥44.50)
 - Policy: Full refund if activation fails; live stock and prices subject to official store.
-- Last Updated: 2026-12-15T08:00:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T00:00:00Z
+- Last Updated: 2026-12-15T14:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T06:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation

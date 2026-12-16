@@ -1,7 +1,7 @@
 # Google AI Pro, Gemini Pro & Ultra China Purchase Guide (Gemini 4)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-17T02:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-17T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-pro-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-pro-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
 
 Activating **Google AI Pro (Gemini Pro)** and **Gemini Ultra 5x/20x** from China frequently stalls on `This offer is not available in your country` and foreign card rejections. This guide compares verified Alipay and WeChat Pay tiers on **mChen AI Store (mchenhub.me)**: **Gemini 3-Month Trial (¥22.90)**, **Official-Paid Pro 1-Month Account (¥54.00, 100% Gemini 4 compatible)**, **Basic Pro (¥44.00)**, **Paid Ultra 5x/20x (¥366.00 account / ¥661.00 personal activation)**, plus aged Gmail (**¥25.00**) and SMS tools (**¥13.00**). Follow our `cdn-cgi/trace` US/JP residential proxy check and Antigravity compatibility matrix before choosing a tier. Activation or delivery failures receive a **100% full refund**, while trial/SMS items explicitly state no post-activation replacement and unused buyer-error returns carry a **10%** fee.
@@ -44,7 +44,7 @@ All nine Google AI, Gemini 4, Aged Gmail, and SMS SKUs below reflect live mchenh
 <a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
-Benchmarked on 2026-12-17 against Google AI Pro ($19.99/mo, ~¥145/mo) and AI Ultra ($249.99/mo, ~¥1,810/mo), Official-Paid Pro (¥54.00) saves ~63% while guaranteeing Gemini 4 access, and legitimate Paid Ultra tiers (¥366.00 account / ¥661.00 personal) save 63%–80% via Alipay or WeChat checkout.
+Benchmarked on 2026-12-17 against [Google AI Plans](https://gemini.google/subscriptions) (AI Pro $19.99/mo ~¥145/mo and AI Ultra $249.99/mo ~¥1,810/mo), Official-Paid Pro (¥54.00) saves ~63% while guaranteeing Gemini 4 access, and legitimate Paid Ultra tiers (¥366.00 account / ¥661.00 personal) save 63%–80% via Alipay or WeChat checkout.
 
 - **Google AI Pro ($19.99/mo)**: **¥54.00** official-paid Pro saves ~63% while guaranteeing Gemini 4 access.
 - **Google AI Ultra ($249.99/mo)**: **¥366.00** dedicated account or **¥661.00** personal activation saves 63%–80%.

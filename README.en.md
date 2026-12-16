@@ -1,8 +1,8 @@
 # Google AI Pro, Gemini Pro & Ultra China Purchase Guide (Gemini 4)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-16T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
-> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
+> **Last Updated**: 2026-12-16T19:50:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-pro-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-pro-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
 
 Activating **Google AI Pro (Gemini Pro)** and **Gemini Ultra 5x/20x** from China frequently stalls on `This offer is not available in your country` and foreign card rejections. This guide compares verified Alipay and WeChat Pay tiers on **mChen AI Store (mchenhub.me)**: **Gemini 3-Month Trial (¥22.90)**, **Official-Paid Pro 1-Month Account (¥54.00, 100% Gemini 4 compatible)**, **Basic Pro (¥44.00)**, **Paid Ultra 5x/20x (¥366.00 account / ¥661.00 personal activation)**, plus aged Gmail (**¥25.00**) and SMS tools (**¥13.00**). Follow our `cdn-cgi/trace` US/JP residential proxy check and Antigravity compatibility matrix before choosing a tier. Activation or delivery failures receive a **100% full refund**, while trial/SMS items explicitly state no post-activation replacement and unused buyer-error returns carry a **10%** fee.
 

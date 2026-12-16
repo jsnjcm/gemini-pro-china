@@ -47,6 +47,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 > 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china) 实时显示为准。
 
+<a id="official-benchmarks"></a>
 ### 官方定价基准与参考来源
 
 对照 [Google AI 官方订阅页（gemini.google/subscriptions）](https://gemini.google/subscriptions) 于 **2026-12-16** 核验的美元基准（按 1 USD ≈ 7.25 RMB 折算），**¥54.00** Pro 与 **¥366–¥661** Ultra 最高省约 74%：
@@ -124,6 +125,7 @@ flowchart TD
 - **自助提号与人工协同**：自动发货类谷歌成品号/邮箱可在 [mChen AI 军火库自助订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china) 实时提取；¥661.00 代开通与 ¥44.50 首登扫码排查需配合客服核验。
 - **防止卡密被恶意扫走**：建议登录商城账号购买；若游客下单，查询密码请使用 **11 位以上手机号或复杂组合**，收到成品谷歌账号后立即检查 Gemini 4 与 Pro/Ultra 权益。
 
+<a id="howto-steps"></a>
 ### Google AI Pro / Ultra 下单提卡与 2FA 首登步骤
 
 购买 Google AI Pro（¥54.00）或 Gemini Ultra（¥366.00 / ¥661.00）只需遵循「确认美/日静态代理与档位 → 填写 11 位以上手机号下单 → 订单查询提卡并用 2FA 生成器首登验证」三步即可完成。
@@ -168,22 +170,27 @@ Google AI 订阅体系对账号权重、付款地区与代理出口一致性较�
 
 > **核心定义与排查结论**：Google AI Pro（¥54 正规充值 Pro 100% 可用 Gemini 4、¥44 基础 Pro、¥22.90 三月体验）与 Gemini Ultra（¥366 成品 / ¥661 代开）的常见登录与支付报错，均需通过美/日静态住宅 IP、独立 Chrome Profile 与合规充值渠道解决；官方开通失败 100% 全额退款。
 
+<a id="faq-account-vs-topup"></a>
 ### 买成品号好还是代开通到自己账号好？
 
 已有干净美区号且希望云盘和记录留在自己名下，选代开通（如 Gemini Ultra 5x / 20x 代开通 ¥661.00）；不想折腾账号地区和绑卡问题，直接买成品独享号更省事。
 
+<a id="faq-antigravity-gemini4"></a>
 ### 反重力（Antigravity）和 Gemini 4 选哪个套餐最合适？
 
 低预算试水可选 [Gemini 代开 3 个月（¥22.90）](https://github.com/jsnjcm/gemini-3month-trial)；追求 100% 可用 Gemini 4 与稳定体验推荐 [正规充值 Pro 1 个月成品号（¥54.00）](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china)；注意 ¥44.00 的普通 Pro 成品号基本不可用反重力。
 
+<a id="faq-something-wrong"></a>
 ### 出现 Something went wrong 怎么办？
 
 登录 **Gemini Pro / Ultra** 出现 `Something went wrong` 多因代理节点被临时标记，请切换干净美区静态 IP、清理缓存并开启全局模式；若遇首登验证或反重力扫码受阻，可用 [谷歌疑难杂症解决（¥44.50）](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-pro-china)。
 
+<a id="faq-activation-refund"></a>
 ### 开通失败能退款吗？
 
 在 **mChen AI 军火库（mchenhub.me）** 选购 **Gemini Pro（¥54.00）** 或 **Ultra（¥366 / ¥661）** 若遇开通不成功或通道故障，**100% 原路全额退款**；买家错拍退未兑换卡密扣 **10%** 手续费。
 
+<a id="faq-country-blocked"></a>
 ### 提示 "此优惠不适用于您的地区" 或 "Your country is not supported" 怎么办？
 
 Google One 升级页出现 `"此优惠不适用于您的地区"` 或 `"Your country is not supported"`，代表账号支付资料属地不在支持列表或代理节点未覆盖美/日等可用区。可切换干净美区静态 IP，或直接入手 **Gemini 正规充值 Pro 成品号（¥54.00）** 与 **Ultra 代开通（¥661.00）**，开通不成功全额退款。

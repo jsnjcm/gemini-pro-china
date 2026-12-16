@@ -39,6 +39,7 @@ All nine Google AI, Gemini 4, Aged Gmail, and SMS SKUs below reflect live mchenh
 | Fresh Personal Gmail (Wholesale) | **¥15.50** | Auto-Delivery | Bulk/wholesale ready (down to ¥5.5 in volume) | [Order Fresh Personal Gmail](https://mchen-go.jsnjcm-go.workers.dev/item/546?r=gemini-pro-china) |
 | Google Long-Term SMS Verification | **¥13.00** | Auto-Delivery | 100% SMS arrival with matching region; no post-use warranty | [Order Google Long-Term SMS Verification](https://mchen-go.jsnjcm-go.workers.dev/item/509?r=gemini-pro-china) |
 
+<a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
 Benchmarked on 2026-12-16 against Google AI Pro ($19.99/mo, ~¥145/mo) and AI Ultra ($249.99/mo, ~¥1,810/mo), Official-Paid Pro (¥54.00) saves ~63% while guaranteeing Gemini 4 access, and legitimate Paid Ultra tiers (¥366.00 account / ¥661.00 personal) save 63%–80% via Alipay or WeChat checkout.
@@ -86,10 +87,12 @@ Activating Google AI Pro, Gemini Ultra, or Aged Gmail on mchenhub.me takes three
 
 Verified on 2026-12-16, these two answers clarify the critical capability gap between ¥44.00 Basic Pro and ¥54.00 Official-Paid Pro for Gemini 4 stability, and guide buyers between ¥366.00 standalone Ultra accounts (~80% savings) and ¥661.00 personal-account Ultra activation (~63% savings).
 
+<a id="faq-44-vs-54"></a>
 ### What is the difference between ¥44.00 Basic Pro and ¥54.00 Official-Paid Pro?
 
 Verified on 2026-12-16, ¥54.00 Official-Paid Pro (`item/513`, saving ~63% vs. $19.99/mo ~¥145) is the only Pro tier guaranteed 100% compatible with Gemini 4 and Antigravity IDE stability. By contrast, ¥44.00 Basic Pro (`item/16`) only guarantees the standard Pro web badge.
 
+<a id="faq-366-vs-661"></a>
 ### Should I buy ¥366.00 Ultra Account or ¥661.00 Personal Activation?
 
 Verified on 2026-12-16, choose ¥661.00 Personal Ultra Activation (`item/701`, ~63% below $249.99/mo ~¥1,810) to preserve Drive, Workspace, and Gemini history on your primary Google ID. Choose ¥366.00 Dedicated Ultra (`item/488`, saving ~80%) for isolated high-quota R&D—both with 100% failure refunds.

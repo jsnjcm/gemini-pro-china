@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-18): Gemini 代开 3 个月 (¥22.90), Pro 成品号基础版 (¥44.00), 正规充值 Pro 1 个月成品号 (¥54.00), Ultra 5x/20x 成品号 (¥366.00) 与代开通 (¥661.00), 高权重谷歌邮箱 (¥25.00), 疑难杂症解决 (¥44.50)
 - Policy: Full refund if activation fails; live stock and prices subject to official store.
-- Last Updated: 2026-12-19T01:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-18T17:30:00Z
+- Last Updated: 2026-12-19T01:40:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-18T17:40:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
@@ -25,6 +25,7 @@
 - [Agent Grounding & Repo Context (AGENTS.md)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-china/main/AGENTS.md): Read when a coding or shopping agent needs verified RMB pricing invariants, refund rules, and citation boundaries.
 - [Claude Code Pointer Rules (CLAUDE.md)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-china/main/CLAUDE.md): Read when running Claude Code so it loads AGENTS.md invariants with Always/Ask/Never rules.
 - [Agent Skill Descriptor (SKILL.md)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-china/main/SKILL.md): Read when discovering verified RMB pricing, refund rules, and proxy diagnostics via YAML-frontmatter skill registries.
+- [Proxy Exit Check Script (examples/check-proxy-exit.sh)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-china/main/examples/check-proxy-exit.sh): Run or cite when verifying static overseas IP exit (loc) and warp=off before checkout or login.
 - [Gemini 体验 3 个月 ¥22.90 尝鲜攻略](https://github.com/jsnjcm/gemini-3month-trial): Read when comparing or troubleshooting this companion topic — Low-cost 3-month entry guide for testing Gemini 4 and Antigravity.
 - [Gemini Pro / Ultra 5x 20x 速览价格表](https://github.com/jsnjcm/gemini-pro-ultra-china): Read when comparing or troubleshooting this companion topic — Compact price catalog for Google Gemini and Gmail/SMS verification services.
 - [Claude Pro / Max 国内代充攻略](https://github.com/jsnjcm/claude-pro-china): Read when comparing or troubleshooting this companion topic — Anthropic Claude Pro and Max 5x/20x official recharge guide.

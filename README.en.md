@@ -119,7 +119,7 @@ Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-17
 - [ChatGPT Plus, Pro $200 & Codex Credits China Guide (¥39–¥3,066)](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
 - [Grok, X Premium & Cursor 3-in-1 Monthly Subscription Guide (¥65–¥1,466)](https://github.com/jsnjcm/grok-x-cursor-china)
 - [Claude Pro / Max 5x & 20x Selection & Anti-Ban Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-max-china)
-- [HeyGen Pro 1-Month AI Avatar Video Membership Guide (¥214.50)](https://github.com/jsnjcm/heygen-pro-china)
+- [HeyGen Pro 1-Month AI Avatar Video Membership Guide (¥201.00)](https://github.com/jsnjcm/heygen-pro-china)
 - [Muse AI Dedicated Account (10/300B Quota) Purchase Guide (¥12.00)](https://github.com/jsnjcm/muse-ai-account)
 - [YouTube Premium Monthly CDK Activation Guide (¥62.00)](https://github.com/jsnjcm/youtube-premium-china)
 

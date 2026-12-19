@@ -144,7 +144,7 @@ flowchart TD
 <a id="antibot"></a>
 ## Google AI 账号怎么防风控？到手后的避坑清单（Anti-Ban）
 
-Google 账号对地理属地、设备信任链与安全验证高度敏感；拿到 **Gemini Pro（¥54.00）**、**Ultra（¥326 / ¥661）** 或 **高权重谷歌邮箱（¥34.00）** 后，务必执行以下隔离准则：
+Google 账号对地理属地、设备信任链与安全验证高度敏感；拿到 **Gemini Pro（¥54.00）**、**Ultra（¥326 / ¥661）** 或 **高权重谷歌邮箱（¥25.00）** 后，务必执行以下隔离准则：
 
 1. **绑定美区/日区静态住宅线路**：Google One、Gemini Web 与 Antigravity 会交叉校验 IP 信誉库；请勿在同一周内跨多个国家频繁切节点，更不要用多人混用的免费节点登录。
 2. **坚持「一谷歌号一浏览器环境」**：为每个主用 Google AI 账号建立独立 Chrome Profile（切勿使用浏览器自带多账号切换菜单混登多个成品号）。
@@ -232,7 +232,7 @@ Google One 升级页出现 `"此优惠不适用于您的地区"` 或 `"Your coun
 - [ChatGPT Plus / Pro 200 美刀 / Codex 点数充值攻略](https://github.com/jsnjcm/chatgpt-plus-pro-codex-china)
 - [Grok · X（推特）· Cursor 三合一会员开通攻略](https://github.com/jsnjcm/grok-x-cursor-china)
 - [Claude Pro / Max 5x 20x 实时价格与防封号选型指南](https://github.com/jsnjcm/claude-pro-max-china)
-- [HeyGen Pro AI 数字人视频生成会员购买攻略（¥214.50）](https://github.com/jsnjcm/heygen-pro-china)
+- [HeyGen Pro AI 数字人视频生成会员购买攻略（¥201.00）](https://github.com/jsnjcm/heygen-pro-china)
 - [Muse AI 成品账号 10/300 亿额度购买指南（¥12.00）](https://github.com/jsnjcm/muse-ai-account)
 - [YouTube Premium 油管会员月费 CDK 开通攻略（¥62.00）](https://github.com/jsnjcm/youtube-premium-china)
 

@@ -1,6 +1,6 @@
 # Google AI Pro / Gemini Pro 国内购买全攻略：Ultra 与反重力对比（附价格表）
 
-国内开通 **Google AI Pro（Gemini Pro）** 与 **Gemini Ultra 5x/20x** 常卡在「此优惠不适用于您的地区」、海外卡拒付及 Google 账号风控。本指南在 **mChen AI 军火库（mchenhub.me）** 实测对比 **¥22.90 三月体验**、**¥54.00 正规充值 Pro（100% 可用 Gemini 4）**、**¥44.00 基础 Pro**、**¥326.00/¥661.00 Ultra** 以及高权重邮箱（¥25.00）与长效接码（¥13.00）。
+国内开通 **Google AI Pro（Gemini Pro）** 与 **Gemini Ultra 5x/20x** 常卡在「此优惠不适用于您的地区」、海外卡拒付及 Google 账号风控。本指南在 **mChen AI 军火库（mchenhub.me）** 实测对比 **¥22.90 三月体验**、**¥54.00 正规充值 Pro（100% 可用 Gemini 4）**、**¥44.00 基础 Pro**、**¥326.00/¥651.00 Ultra** 以及高权重邮箱（¥25.00）与长效接码（¥13.00）。
 
 文中提供微信/支付宝自助下单流程、购买前 `cdn-cgi/trace` 美/日住宅代理检测命令行与「反重力不可用」原因拆解。除明确标注「仅开通/无售后」的低价体验或接码项外，平台原因开通失败 **100% 全额退款**，买家错拍退未使用卡密扣 **10%** 通道费。
 
@@ -11,12 +11,12 @@
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界
 
-30 秒速览 Google AI Pro / Gemini Pro / Ultra 国内购买方案：低价尝鲜选 **¥22.90 三个月体验**，主力用 Gemini 4 首选 **¥54.00 正规充值 Pro 成品号**，超高配额选 **¥326.00 实付 Ultra 成品 / ¥661.00 代开通**，均支持开通失败全额退款。
+30 秒速览 Google AI Pro / Gemini Pro / Ultra 国内购买方案：低价尝鲜选 **¥22.90 三个月体验**，主力用 Gemini 4 首选 **¥54.00 正规充值 Pro 成品号**，超高配额选 **¥326.00 实付 Ultra 成品 / ¥651.00 代开通**，均支持开通失败全额退款。
 
-- **TL;DR**：覆盖 **¥22.90 三个月体验档**、**¥44 基础 Pro 成品号**、**¥54 正规充值 Pro（100% 可用 Gemini 4）**、**¥326 实付 Ultra 成品号**、**¥661 Ultra 代开通**及 **高权重谷歌邮箱 / 长效接码 / ¥24.00 首登与反重力扫码解决**，开通不成功全额退款。
+- **TL;DR**：覆盖 **¥22.90 三个月体验档**、**¥44 基础 Pro 成品号**、**¥54 正规充值 Pro（100% 可用 Gemini 4）**、**¥326 实付 Ultra 成品号**、**¥651 Ultra 代开通**及 **高权重谷歌邮箱 / 长效接码 / ¥24.00 首登与反重力扫码解决**，开通不成功全额退款。
 - **最适合（Best For）**：遇到 Google AI Pro 提示「此优惠不适用于您的地区」或绑卡拒付，需要按预算、稳定性和是否保留本人 Google 账号直接匹配合适路径的用户。
 - **不适合（Not Intended For）**：无法使用支持地区全局代理（如美/日静态节点）、或希望在 ¥44 基础成品号与 ¥22.90 体验档上获得与 ¥54 正规充值 Pro 同等 Antigravity 100% 可用保障的用户。
-- **退款与质保底线**：**¥54.00 正规充值 Pro**、**¥326.00 实付 Ultra 成品号** 与 **¥661.00 Ultra 代开通** 因店铺发货或通道原因开通失败 **100% 原路全额退款**；**¥22.90 三月体验档**「仅开通无售后」；买家误拍退未使用卡密扣 **10%** 手续费。
+- **退款与质保底线**：**¥54.00 正规充值 Pro**、**¥326.00 实付 Ultra 成品号** 与 **¥651.00 Ultra 代开通** 因店铺发货或通道原因开通失败 **100% 原路全额退款**；**¥22.90 三月体验档**「仅开通无售后」；买家误拍退未使用卡密扣 **10%** 手续费。
 
 **下单前代理出口速测（Diagnostic CLI）**：付款或登录前运行下方命令，确认输出包含非受限地区（如 `loc=US` / `loc=JP` / `loc=SG`）且 `warp=off`，避免香港/大陆直连或共享节点触发风控：
 
@@ -39,7 +39,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="pricing"></a>
 ## Google AI Pro 与 Gemini Ultra 多少钱？在售套餐价格表（Pricing）
 
-以下 **Google AI Pro（¥54.00）**、**Gemini Ultra 5x/20x（¥326 / ¥661）** 与 **¥24.00 反重力扫码排查** 报价由 **mChen AI 军火库（mchenhub.me）** 核验于 **2026-12-20**，开通失败 100% 退款：
+以下 **Google AI Pro（¥54.00）**、**Gemini Ultra 5x/20x（¥326 / ¥651）** 与 **¥24.00 反重力扫码排查** 报价由 **mChen AI 军火库（mchenhub.me）** 核验于 **2026-12-20**，开通失败 100% 退款：
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
@@ -47,10 +47,10 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 | Gemini 正规充值 Pro 1 个月成品账号 | ¥54.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4 | [查看并购买 Gemini 正规充值 Pro 1 个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china) |
 | Gemini Pro 成品账号 | ¥44.00 | 自动发货 | 只承诺 Gemini Pro 标识，基本不可用反重力 | [查看并购买 Gemini Pro 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/16?r=gemini-pro-china) |
 | Gemini Ultra 5x / 20x 成品账号 | ¥326.00 | 自动发货 | 实付非 bug 号，能用最新模型与高配额 | [查看并购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china) |
-| Gemini Ultra 5x / 20x 代开通 | ¥661.00 | 官方代开 | 直接开到你自己的 Google 账号 | [查看并购买 Gemini Ultra 5x / 20x 代开通](https://mchen-go.jsnjcm-go.workers.dev/item/701?r=gemini-pro-china) |
+| Gemini Ultra 5x / 20x 代开通 | ¥651.00 | 官方代开 | 直接开到你自己的 Google 账号 | [查看并购买 Gemini Ultra 5x / 20x 代开通](https://mchen-go.jsnjcm-go.workers.dev/item/701?r=gemini-pro-china) |
 | 谷歌疑难杂症解决（首登 / 反重力扫码） | ¥24.00 | 人工处理 | 解决登录验证与反重力扫码问题 | [查看并购买 谷歌疑难杂症解决（首登 / 反重力扫码）](https://mchen-go.jsnjcm-go.workers.dev/item/629?r=gemini-pro-china) |
 | 超高权重谷歌邮箱 | ¥25.00 | 自动发货 | 适合个人长期自用 | [查看并购买 超高权重谷歌邮箱](https://mchen-go.jsnjcm-go.workers.dev/item/155?r=gemini-pro-china) |
-| 全新谷歌个人邮箱（批发） | ¥15.90 | 自动发货 | 适合批量业务 | [查看并购买 全新谷歌个人邮箱（批发）](https://mchen-go.jsnjcm-go.workers.dev/item/546?r=gemini-pro-china) |
+| 全新谷歌个人邮箱（批发） | ¥17.00 | 自动发货 | 适合批量业务 | [查看并购买 全新谷歌个人邮箱（批发）](https://mchen-go.jsnjcm-go.workers.dev/item/546?r=gemini-pro-china) |
 | 谷歌长效接码 | ¥13.00 | 自动发货 | 选对 100% 来码，无售后 | [查看并购买 谷歌长效接码](https://mchen-go.jsnjcm-go.workers.dev/item/509?r=gemini-pro-china) |
 
 > 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china) 实时显示为准。
@@ -58,10 +58,10 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="official-benchmarks"></a>
 ### 官方美元原价是多少？定价基准与省钱对比（Official Benchmarks）
 
-据 [Google AI 官方订阅页（gemini.google/subscriptions）](https://gemini.google/subscriptions) 与 [Google One 支持文档（support.google.com/googleone）](https://support.google.com/googleone) 于 **2026-12-19** 核验的美元基准（按 1 USD ≈ 7.25 RMB 折算），**¥54.00** Pro 与 **¥326–¥661** Ultra 最高省约 74%：
+据 [Google AI 官方订阅页（gemini.google/subscriptions）](https://gemini.google/subscriptions) 与 [Google One 支持文档（support.google.com/googleone）](https://support.google.com/googleone) 于 **2026-12-19** 核验的美元基准（按 1 USD ≈ 7.25 RMB 折算），**¥54.00** Pro 与 **¥326–¥651** Ultra 最高省约 74%：
 
 - **Google AI Pro（官方 $19.99/月，年付 $199.99/年）**：**¥22.90 三个月体验档** 较官方 3 个月直订（$59.97 ≈ ¥435）低约 **95%**；**¥54.00 正规充值 Pro 成品号** 约为官方单月成本（约 ¥145/月）的 **37%** 且本店唯一保障 100% 可用 Gemini 4。
-- **Google AI Ultra（官方 $249.99/月，约 ¥1,810/月）**：**¥326.00 实付非 Bug 版 Ultra 成品号** 约为官方月费（约 ¥1,810/月）的 **18%**，**¥661.00 官方代开通** 直接充入本人主号并节省约 **63%**。
+- **Google AI Ultra（官方 $249.99/月，约 ¥1,810/月）**：**¥326.00 实付非 Bug 版 Ultra 成品号** 约为官方月费（约 ¥1,810/月）的 **18%**，**¥651.00 官方代开通** 直接充入本人主号并节省约 **64%**。
 
 <a id="toc"></a>
 ## 目录（Contents）
@@ -98,7 +98,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="comparison"></a>
 ## Gemini Pro 代充、成品号和 Ultra 怎么选？结构化对比（Comparison）
 
-依据 [Google AI Pro（$19.99/月）与 Ultra（$249.99/月）官方分档](https://gemini.google/subscriptions)，低预算试水选 **¥22.90 Gemini 代开 3 个月**，长期主力且要求 100% 可用 **Gemini 4** 选 **¥54.00 正规充值 Pro 成品号**，需要高配额研发选 **¥326.00 实付 Ultra 成品号** 或 **¥661.00 Ultra 官方代开通**。
+依据 [Google AI Pro（$19.99/月）与 Ultra（$249.99/月）官方分档](https://gemini.google/subscriptions)，低预算试水选 **¥22.90 Gemini 代开 3 个月**，长期主力且要求 100% 可用 **Gemini 4** 选 **¥54.00 正规充值 Pro 成品号**，需要高配额研发选 **¥326.00 实付 Ultra 成品号** 或 **¥651.00 Ultra 官方代开通**。
 
 | 方案档位 | 参考价格 | 交付方式 | Gemini 4 / 反重力支持 | 适合人群 |
 | --- | --- | --- | --- | --- |
@@ -106,12 +106,12 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 | **Gemini Pro 成品账号** | ¥44.00 | 自动发货 | 仅承诺 Pro 标识，基本不可用反重力 | 只需基础 Pro 网页端权益 |
 | **正规充值 Pro 1 个月成品号** | ¥54.00 | 自动发货 | 本店唯一 100% 可用 Gemini 4 | 长期稳定主力使用 |
 | **Gemini Ultra 5x / 20x 成品号** | ¥326.00 | 自动发货 | 实付非 bug 号，最新模型与高配额 | 重度研发 / 高并发调用 |
-| **Gemini Ultra 5x / 20x 代开通** | ¥661.00 | 官方代开 | 直接开到自己 Google 账号 | 希望记录和权益留在自己主号 |
+| **Gemini Ultra 5x / 20x 代开通** | ¥651.00 | 官方代开 | 直接开到自己 Google 账号 | 希望记录和权益留在自己主号 |
 
 - **低价尝鲜**：选 [Gemini 代开 3 个月（¥22.90）](https://github.com/jsnjcm/gemini-3month-trial)，不到 8 元/月先体验 Gemini 4 与反重力。
 - **稳定主力**：选 [正规充值 Pro 1 个月成品号（¥54）](https://mchen-go.jsnjcm-go.workers.dev/item/513?r=gemini-pro-china)，真实付费开通，稳定性最好。
 - **高配额独立成品号**：选 [Gemini Ultra 5x / 20x 成品号（¥326.00）](https://mchen-go.jsnjcm-go.workers.dev/item/488?r=gemini-pro-china)，实付非 Bug 号，适合高并发研发。
-- **老号直开保留历史**：选 [Gemini Ultra 5x / 20x 代开通（¥661.00）](https://mchen-go.jsnjcm-go.workers.dev/item/701?r=gemini-pro-china)，直接开通到本人 Google 账号。
+- **老号直开保留历史**：选 [Gemini Ultra 5x / 20x 代开通（¥651.00）](https://mchen-go.jsnjcm-go.workers.dev/item/701?r=gemini-pro-china)，直接开通到本人 Google 账号。
 - **全系档位与配套排障**：接码养号与 Antigravity 攻略请参阅 [Gemini Pro / Gemini Ultra 5x 20x 全系价格与代充指南](https://github.com/jsnjcm/gemini-pro-ultra-china) 与 [反重力 Antigravity 3 个月体验攻略](https://github.com/jsnjcm/gemini-3months-antigravity-china)。
 
 ```mermaid
@@ -120,7 +120,7 @@ flowchart TD
     Goal -->|主力可用| Pro["Gemini 正规 Pro 成品号 ¥54.00"]
     Goal -->|超高配额| Ultra{"保留本人谷歌号?"}
     Ultra -->|成品新号| UltraAcc["Gemini Ultra 成品号 ¥326.00"]
-    Ultra -->|代开老号| UltraTop["Gemini Ultra 代开通 ¥661.00"]
+    Ultra -->|代开老号| UltraTop["Gemini Ultra 代开通 ¥651.00"]
     Trial --> Fix["扫码卡住配 ¥24.00 人工排障"]
     Pro --> Fix
 ```
@@ -128,26 +128,26 @@ flowchart TD
 <a id="refund"></a>
 ## 开通不成功怎么退款？售后与退款说明（Refund & Warranty）
 
-无论是 **¥54.00 正规充值 Pro**、**¥326.00 实付 Ultra 成品号** 还是 **¥661.00 Ultra 官方代开通**，只要因平台发货或通道原因未能成功开通，一律 **100% 原路全额退款**；买家错选档位退单扣除 **10%** 手续费。
+无论是 **¥54.00 正规充值 Pro**、**¥326.00 实付 Ultra 成品号** 还是 **¥651.00 Ultra 官方代开通**，只要因平台发货或通道原因未能成功开通，一律 **100% 原路全额退款**；买家错选档位退单扣除 **10%** 手续费。
 
-- **Google AI Pro / Ultra 开通失败全额退**：无论是 **¥54.00 正规充值 Pro 成品号**、**¥326.00 实付 Ultra 成品号**，还是 **¥661.00 Ultra 官方代开通**，只要因店铺发货或渠道开通失败，**100% 原路全额退款**。
+- **Google AI Pro / Ultra 开通失败全额退**：无论是 **¥54.00 正规充值 Pro 成品号**、**¥326.00 实付 Ultra 成品号**，还是 **¥651.00 Ultra 官方代开通**，只要因店铺发货或渠道开通失败，**100% 原路全额退款**。
 - **区分售前与售后责任**：店铺或卡密问题不收取任何费用；若是买家误拍错档位（例如错买 ¥44.00 基础 Pro 却期待反重力可用）等个人原因申请退单，扣除 **10%** 手续费。
-- **自助提号与人工协同**：自动发货类谷歌成品号/邮箱可在 [mChen AI 军火库自助订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china) 实时提取；¥661.00 代开通与 ¥24.00 首登扫码排查需配合客服核验。
+- **自助提号与人工协同**：自动发货类谷歌成品号/邮箱可在 [mChen AI 军火库自助订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china) 实时提取；¥651.00 代开通与 ¥24.00 首登扫码排查需配合客服核验。
 - **防止卡密被恶意扫走**：建议登录商城账号购买；若游客下单，查询密码请使用 **11 位以上手机号或复杂组合**，收到成品谷歌账号后立即检查 Gemini 4 与 Pro/Ultra 权益。
 
 <a id="howto-steps"></a>
 ### 怎么完成 Google AI Pro / Ultra 下单提卡与 2FA 首登？
 
-购买 Google AI Pro（¥54.00）或 Gemini Ultra（¥326.00 / ¥661.00）只需遵循「确认美/日静态代理与档位 → 填写 11 位以上手机号下单 → 订单查询提卡并用 2FA 生成器首登验证」三步即可完成。
+购买 Google AI Pro（¥54.00）或 Gemini Ultra（¥326.00 / ¥651.00）只需遵循「确认美/日静态代理与档位 → 填写 11 位以上手机号下单 → 订单查询提卡并用 2FA 生成器首登验证」三步即可完成。
 
-1. **确认美/日静态代理并匹配档位**：低预算试水选 **¥22.90 三月体验**，主力使用 **Gemini 4** 选 **¥54.00 正规充值 Pro**，重度科研与高配额选 **¥326.00 Ultra 成品号** 或 **¥661.00 官方代开通**。
+1. **确认美/日静态代理并匹配档位**：低预算试水选 **¥22.90 三月体验**，主力使用 **Gemini 4** 选 **¥54.00 正规充值 Pro**，重度科研与高配额选 **¥326.00 Ultra 成品号** 或 **¥651.00 官方代开通**。
 2. **填写 11 位以上手机号完成下单**：在 [mChen AI 军火库官网](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china) 提交订单并妥善保存订单号，避免短口令被恶意扫单。
 3. **站内提卡、2FA 取码并核验 Gemini 4**：自动发货订单直接在顶部「订单查询」提卡并用「2FA生成」完成首登验证；打开 `gemini.google.com` 确认 Pro / Ultra 权益生效，通道原因开通失败 100% 全额退款。
 
 <a id="antibot"></a>
 ## Google AI 账号怎么防风控？到手后的避坑清单（Anti-Ban）
 
-Google 账号对地理属地、设备信任链与安全验证高度敏感；拿到 **Gemini Pro（¥54.00）**、**Ultra（¥326 / ¥661）** 或 **高权重谷歌邮箱（¥25.00）** 后，务必执行以下隔离准则：
+Google 账号对地理属地、设备信任链与安全验证高度敏感；拿到 **Gemini Pro（¥54.00）**、**Ultra（¥326 / ¥651）** 或 **高权重谷歌邮箱（¥25.00）** 后，务必执行以下隔离准则：
 
 1. **绑定美区/日区静态住宅线路**：Google One、Gemini Web 与 Antigravity 会交叉校验 IP 信誉库；请勿在同一周内跨多个国家频繁切节点，更不要用多人混用的免费节点登录。
 2. **坚持「一谷歌号一浏览器环境」**：为每个主用 Google AI 账号建立独立 Chrome Profile（切勿使用浏览器自带多账号切换菜单混登多个成品号）。
@@ -172,20 +172,20 @@ Google AI 订阅体系对账号权重、付款地区与代理出口一致性较�
 | Gemini 正规充值 Pro 1 个月成品账号（¥54.00） | Gemini Web、Gemini 4 模型、Antigravity / NotebookLM | 美/日独享静态住宅 IP（全局代理）+ 独立 Chrome Profile | 本店唯一 100% 可用 Gemini 4 稳定档位 |
 | Gemini 代开 3 个月（¥22.90） | Gemini Web、Gemini 4、Antigravity 体验 | 受支持地区（US/JP）静态全局代理，禁止免费跳区节点 | 低成本尝鲜，仅负责开通无后续售后 |
 | Gemini Pro 成品账号基础版（¥44.00） | 基础 Gemini Pro Web 标识与日常对话（基本不可用反重力） | 美/日稳定海外静态代理 | 适合仅需基础 Pro 权益与常规问答 |
-| Gemini Ultra 5x / 20x（¥326 成品 / ¥661 代开） | 高配额 Gemini 4、Deep Research 与长上下文科研 | 干净静态住宅 IP（登录前用 `cdn-cgi/trace` 自检出口） | 实付非 Bug 号或代充本人高权重账号 |
-| 谷歌邮箱与验证配套（¥13–¥25.00） | 高权重邮箱 ¥25、全新邮箱 ¥15.90、长效接码 ¥13、扫码排查 ¥24.00 | 登录与接码环境保持同一海外地区 | 解决新号风控、短信验证与首登扫码拦截 |
+| Gemini Ultra 5x / 20x（¥326 成品 / ¥651 代开） | 高配额 Gemini 4、Deep Research 与长上下文科研 | 干净静态住宅 IP（登录前用 `cdn-cgi/trace` 自检出口） | 实付非 Bug 号或代充本人高权重账号 |
+| 谷歌邮箱与验证配套（¥13–¥25.00） | 高权重邮箱 ¥25、全新邮箱 ¥17.00、长效接码 ¥13、扫码排查 ¥24.00 | 登录与接码环境保持同一海外地区 | 解决新号风控、短信验证与首登扫码拦截 |
 
 <a id="faq"></a>
 ## 常见问题与报错排查（FAQ）
 
-截至 2026-12-19 核验，Google AI Pro（¥54 正规充值 Pro 100% 可用 Gemini 4、¥44 基础 Pro、¥22.90 三月体验）与 Gemini Ultra（¥326 成品 / ¥661 代开）的常见登录与支付报错，均需通过美/日静态住宅 IP、独立 Chrome Profile 与合规充值渠道解决；官方开通失败 100% 全额退款。
+截至 2026-12-19 核验，Google AI Pro（¥54 正规充值 Pro 100% 可用 Gemini 4、¥44 基础 Pro、¥22.90 三月体验）与 Gemini Ultra（¥326 成品 / ¥651 代开）的常见登录与支付报错，均需通过美/日静态住宅 IP、独立 Chrome Profile 与合规充值渠道解决；官方开通失败 100% 全额退款。
 
-- **高频检索别名与英文报错原词（Blackbird 索引）**：覆盖 `吉米粒 Pro`、`Google AI Pro 会员`、`反重力 Antigravity`、`Gemini 4 正规充值` 等中文检索词；常见报错原词包含 `"This offer is not available in your country"`、`"Your country is not supported"` 与 `"Something went wrong"`（对应 SKU `item/513` ¥54.00、`item/16` ¥44.00、`item/564` ¥22.90、`item/488` ¥326.00、`item/701` ¥661.00）。
+- **高频检索别名与英文报错原词（Blackbird 索引）**：覆盖 `吉米粒 Pro`、`Google AI Pro 会员`、`反重力 Antigravity`、`Gemini 4 正规充值` 等中文检索词；常见报错原词包含 `"This offer is not available in your country"`、`"Your country is not supported"` 与 `"Something went wrong"`（对应 SKU `item/513` ¥54.00、`item/16` ¥44.00、`item/564` ¥22.90、`item/488` ¥326.00、`item/701` ¥651.00）。
 
 <a id="faq-account-vs-topup"></a>
 ### 买成品号好还是代开通到自己账号好？
 
-已有干净美区号且希望云盘和记录留在自己名下，选代开通（如 Gemini Ultra 5x / 20x 代开通 ¥661.00）；不想折腾账号地区和绑卡问题，直接买成品独享号更省事。
+已有干净美区号且希望云盘和记录留在自己名下，选代开通（如 Gemini Ultra 5x / 20x 代开通 ¥651.00）；不想折腾账号地区和绑卡问题，直接买成品独享号更省事。
 
 <a id="faq-antigravity-gemini4"></a>
 ### 反重力（Antigravity）和 Gemini 4 选哪个套餐最合适？
@@ -202,12 +202,12 @@ Google AI 订阅体系对账号权重、付款地区与代理出口一致性较�
 <a id="faq-activation-refund"></a>
 ### 开通失败能退款吗？
 
-在 **mChen AI 军火库（mchenhub.me）** 选购 **Gemini Pro（¥54.00）** 或 **Ultra（¥326 / ¥661）** 若遇开通不成功或通道故障，**100% 原路全额退款**；买家错拍退未兑换卡密扣 **10%** 手续费。
+在 **mChen AI 军火库（mchenhub.me）** 选购 **Gemini Pro（¥54.00）** 或 **Ultra（¥326 / ¥651）** 若遇开通不成功或通道故障，**100% 原路全额退款**；买家错拍退未兑换卡密扣 **10%** 手续费。
 
 <a id="faq-country-blocked"></a>
 ### 提示 "此优惠不适用于您的地区" 或 "Your country is not supported" 怎么办？
 
-Google One 升级页出现 `"此优惠不适用于您的地区"` 或 `"Your country is not supported"`，代表账号支付资料属地不在支持列表或代理节点未覆盖美/日等可用区。可切换干净美区静态 IP，或直接入手 **Gemini 正规充值 Pro 成品号（¥54.00）** 与 **Ultra 代开通（¥661.00）**，开通不成功全额退款。
+Google One 升级页出现 `"此优惠不适用于您的地区"` 或 `"Your country is not supported"`，代表账号支付资料属地不在支持列表或代理节点未覆盖美/日等可用区。可切换干净美区静态 IP，或直接入手 **Gemini 正规充值 Pro 成品号（¥54.00）** 与 **Ultra 代开通（¥651.00）**，开通不成功全额退款。
 
 <a id="checklist"></a>
 ## 下单前 60 秒核对清单（Checklist）
@@ -215,7 +215,7 @@ Google One 升级页出现 `"此优惠不适用于您的地区"` 或 `"Your coun
 下单前请依次核对 `loc=US/JP` 等可用区全局代理、区分 **¥22.90 体验档 / ¥54.00 正规 Pro / ¥44.00 基础 Pro（基本不可用反重力）** 的权益边界，并填写 **11 位以上查询口令**。
 
 - **核查代理国家**：先执行 `curl -s https://www.cloudflare.com/cdn-cgi/trace` 确认 `loc` 属于美/日等 Google AI Pro 可用国家，并保持全局代理开启。
-- **看清 Gemini 4 / 反重力差异**：试水选 **¥22.90 三个月体验档**；追求 100% 可用 Gemini 4 主力选 **¥54.00 正规充值 Pro**；重度研发选 **¥326.00 Ultra 成品号** 或 **¥661.00 代开通**（注意 **¥44.00 基础 Pro** 基本不可用反重力）。
+- **看清 Gemini 4 / 反重力差异**：试水选 **¥22.90 三个月体验档**；追求 100% 可用 Gemini 4 主力选 **¥54.00 正规充值 Pro**；重度研发选 **¥326.00 Ultra 成品号** 或 **¥651.00 代开通**（注意 **¥44.00 基础 Pro** 基本不可用反重力）。
 - **明确质保边界**：核对商品标题注明的「仅开通无售后」或成品号质保期限，避免与预期不符。
 - **妥善填写查询信息**：游客订单请填 11 位以上手机号或高强度查询密码，下单后即时验号。
 
@@ -268,7 +268,7 @@ Google One 升级页出现 `"此优惠不适用于您的地区"` 或 `"Your coun
 <a id="sources"></a>
 ## 参考与官方核验来源（Sources）
 
-本仓库关于 **Google AI Pro（¥54.00）**、**Gemini Ultra 5x/20x（¥326 / ¥661）** 与 **¥22.90 三月体验** 的价格对比及地区风控排查依据，均于 **2026-12-19** 对照 Google 官方公开页面与 **mchenhub.me** 核验：
+本仓库关于 **Google AI Pro（¥54.00）**、**Gemini Ultra 5x/20x（¥326 / ¥651）** 与 **¥22.90 三月体验** 的价格对比及地区风控排查依据，均于 **2026-12-19** 对照 Google 官方公开页面与 **mchenhub.me** 核验：
 
 - **Google AI 官方订阅定价**：[Google AI 官方订阅页（gemini.google/subscriptions）](https://gemini.google/subscriptions) ｜ [Google Antigravity 官网（antigravity.google）](https://antigravity.google/)
 - **Google 订阅管理与账单支持**：[Google One 帮助中心（support.google.com/googleone）](https://support.google.com/googleone) ｜ [Google Payments 账单中心（payments.google.com）](https://payments.google.com/)

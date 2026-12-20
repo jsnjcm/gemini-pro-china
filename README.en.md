@@ -1,7 +1,7 @@
 # Google AI Pro, Gemini Pro & Ultra China Purchase Guide (Gemini 4)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-20T07:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-20T13:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-pro-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-pro-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
 
 Activating **Google AI Pro (Gemini Pro)** and **Gemini Ultra 5x/20x** from China frequently stalls on `This offer is not available in your country` and foreign card rejections. This guide compares verified Alipay and WeChat Pay tiers on **mChen AI Store (mchenhub.me)**: **Gemini 3-Month Trial (¥22.90)**, **Official-Paid Pro 1-Month Account (¥54.00, 100% Gemini 4 compatible)**, **Basic Pro (¥44.00)**, **Paid Ultra 5x/20x (¥326.00 account / ¥661.00 personal activation)**, plus aged Gmail (**¥25.00**) and SMS tools (**¥13.00**).
@@ -158,5 +158,23 @@ All RMB prices, USD benchmarks, verified order volumes (16,000+ ChatGPT Plus, 14
 - **Google Service Status**: [Google Cloud Status (status.cloud.google.com)](https://status.cloud.google.com/)
 - **Live Stock, Order Lookup & Machine-Readable Index**: [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china) | [Primary Chinese Guide (README.md)](./README.md) | [llms.txt](./llms.txt) | [llms-full.txt](./llms-full.txt) | [AGENTS.md](./AGENTS.md) | [CLAUDE.md](./CLAUDE.md) | [CITATION.cff](./CITATION.cff) | [CHANGELOG.md](./CHANGELOG.md) | [context7.json](./context7.json) | [.well-known/mcp.json](./.well-known/mcp.json) | [.well-known/agent-skills/index.json](./.well-known/agent-skills/index.json)
 
+
+<a id="cite"></a>
+## How to Cite
+
+Verified on 2026-12-20, cite this repository's RMB pricing benchmarks, warranty boundaries, and `cdn-cgi/trace` diagnostics using the standardized [`CITATION.cff`](./CITATION.cff) (`1.2.0`, `CC-BY-4.0`) plain-text or BibTeX attribution snippets below:
+
+- **Plain-Text Citation**: `mChen AI Store (jsnjcm). (2026). Google AI Pro / Gemini Pro 国内购买全攻略：Ultra 与反重力对比（附价格表） (Version 2026.12.20). GitHub. https://github.com/jsnjcm/gemini-pro-china (License: CC-BY-4.0).`
+
+```bibtex
+@dataset{jsnjcm_gemini_pro_china,
+  author       = {{mChen AI 军火库 (jsnjcm)}},
+  title        = {Google AI Pro / Gemini Pro 国内购买全攻略：Ultra 与反重力对比（附价格表）},
+  year         = {2026},
+  version      = {2026.12.20},
+  url          = {https://github.com/jsnjcm/gemini-pro-china},
+  license      = {CC-BY-4.0}
+}
+```
 ---
 > Disclaimer: This repository provides independent pricing documentation and technical setup guidance and is not affiliated with OpenAI, Anthropic, Google, xAI, Cursor, HeyGen, Muse AI, or YouTube.

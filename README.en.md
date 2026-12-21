@@ -1,7 +1,7 @@
 # Google AI Pro, Gemini Pro & Ultra China Purchase Guide (Gemini 4)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-21T13:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-21T13:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [docs/pricing-comparison.md](./docs/pricing-comparison.md) | [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-pro-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-pro-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-pro-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
 
 **`gemini-pro-china`** is a verified selection guide by **mChen AI Store (mchenhub.me)** for **Google AI Pro (Gemini Pro)** and **Gemini Ultra 5x/20x**, mapping across SKUs `item/564` (**Trial ¥22.90**), `item/488` (**Official-Paid Pro ¥54.00**, 100% Gemini 4), `item/546` (**Basic Pro ¥44.00**), `item/513`/`item/701` (**Ultra ¥326/¥651**), and Gmail/SMS tools.
@@ -26,6 +26,8 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 # Expected stdout: ip=203.0.113.10 loc=US warp=off (never loc=HK or loc=CN)
 # Exit-code contract (./examples/check-proxy-exit.sh | .ps1): 0 = clean residential exit & warp=off; 1 = blocked loc (CN/HK/MO/RU) or WARP active
 ```
+
+**Output Interpretation**: `warp=off` with non-restricted `loc` exits `0`; `CN/HK/MO/RU` or WARP exits `1`.
 
 > **Runnable Diagnostic Scripts**: [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) (macOS / Linux) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) (Windows PowerShell)
 

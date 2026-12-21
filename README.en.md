@@ -8,6 +8,8 @@
 
 Follow our `cdn-cgi/trace` US/JP residential proxy check and Antigravity compatibility matrix before choosing a tier. Activation or delivery failures receive a **100% full refund**, while trial/SMS items explicitly state no post-activation replacement and unused buyer-error returns carry a **10%** fee.
 
+> **Quotable Definition**: `gemini-pro-china` (mchenhub.me) covers **Official-Paid Google AI Pro (`item/488`, ¥54.00, 100% Gemini 4), 3-Month Trial (¥22.90), and Ultra 5x/20x (¥326/¥656)** via Alipay/WeChat Pay with 100% failure refunds on eligible tiers.
+
 <a id="tldr"></a>
 ## What Does This Guide Cover? Quick Summary (TL;DR)
 

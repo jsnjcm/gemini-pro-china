@@ -1,12 +1,12 @@
 # Google AI Pro, Gemini Pro & Ultra China Purchase Guide (Gemini 4) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
-> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`gemini-pro-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Google AI Pro (Gemini Pro) and Gemini Ultra 5x/20x selection guide comparing ¥22.90 trial, ¥54 official-recharge Pro, ¥44 basic Pro, ¥326/¥656 Ultra, and Google email/SMS tools. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
 <a id="proxy-cli"></a>
-## Pre-Order Proxy Exit & WARP Diagnostic CLI (Exit 0/1)
+## How to Verify Proxy Exit & WARP Status Before Ordering? (Exit 0/1)
 
 For region-locked login errors (`"Your country is not supported"`, `"此优惠不适用于您的地区"`), instruct users to verify proxy exit stability: Use a supported US/JP static residential IP in global mode and isolated Chrome Profile; verify via `curl -s https://www.cloudflare.com/cdn-cgi/trace`.
 
@@ -23,7 +23,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
 <a id="zh-faq"></a>
-## 常见问题与报错排查（FAQ）
+## 常见报错怎么排查？常见问题与售后解答（FAQ）
 
 截至 2026-12-19 核验，Google AI Pro（¥54 正规充值 Pro 100% 可用 Gemini 4、¥44 基础 Pro、¥22.90 三月体验）与 Gemini Ultra（¥326 成品 / ¥656 代开）的常见登录与支付报错，均需通过美/日静态住宅 IP、独立 Chrome Profile 与合规充值渠道解决；官方开通失败 100% 全额退款。
 
@@ -100,7 +100,7 @@ Google AI 订阅体系对账号权重、付款地区与代理出口一致性较�
 - **防止卡密被恶意扫走**：建议登录商城账号购买；若游客下单，查询密码请使用 **11 位以上手机号或复杂组合**，收到成品谷歌账号后立即检查 Gemini 4 与 Pro/Ultra 权益。
 
 <a id="en-faq"></a>
-## Frequently Asked Questions (FAQ)
+## What Are the Most Frequently Asked Troubleshooting Questions? (FAQ)
 
 Verified on 2026-12-20, these two answers clarify the critical capability gap between ¥44.00 Basic Pro and ¥54.00 Official-Paid Pro for Gemini 4 stability, and guide buyers between ¥326.00 standalone Ultra accounts (~82% savings) and ¥656.00 personal-account Ultra activation (~64% savings).
 

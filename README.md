@@ -4,7 +4,7 @@
 
 文中提供微信/支付宝自助下单流程、购买前 `cdn-cgi/trace` 美/日住宅代理检测命令行与「反重力不可用」原因拆解。除明确标注「仅开通/无售后」的低价体验或接码项外，平台原因开通失败 **100% 全额退款**，买家错拍退未使用卡密扣 **10%** 通道费。
 
-> **最后更新（Last Updated）**：2026-12-21（`2026-12-21T07:35:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
+> **最后更新（Last Updated）**：2026-12-21（`2026-12-21T13:25:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
 > **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/gemini-pro-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-pro-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-pro-china) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
 > **语言 / Language**：**简体中文（主文档）** ｜ [English Guide (README.en.md)](./README.en.md)
 

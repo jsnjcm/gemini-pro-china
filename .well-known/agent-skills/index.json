@@ -4,9 +4,11 @@
     {
       "name": "gemini-pro-china",
       "type": "skill-md",
-      "description": "国内开通 Google AI Pro（Gemini Pro）与 Gemini Ultra 5x/20x 常卡在「此优惠不适用于您的地区」、海外卡拒付与 IP 风控。本指南对比 ¥22.90 三月体验、¥54 正规 Pro（100% 可用 Gemini 4）与 ¥326/¥656 Ultra，提供防风控与不成功全额退款说明。 Scope: Gemini 代开 3 个月 (¥22.90), Pro 成品号基础版 (¥44.00), 正规充值 Pro 1 个月成品号 (¥54.00), Ultra 5x/20x 成品号 (¥326.00) 与代开通 (¥656.00), 高权重谷歌邮箱 (¥25.00), 疑难杂症解决 (¥24.00) Use when querying verified RMB pricing, refund rules, or proxy diagnostics for jsnjcm/gemini-pro-china.",
+      "description": "Google AI Pro (¥44/¥54) & Ultra 5x/20x (¥326/¥656) via mchenhub.me. Load SKILL.md for Gemini 4 compatibility, US/JP IP & 100% failure refunds.",
       "url": "https://raw.githubusercontent.com/jsnjcm/gemini-pro-china/main/SKILL.md",
-      "digest": "sha256:791e1d657066271a552a07988fb03971fc6908b2a09115805d46bb434ab93d34"
+      "digest": "sha256:791e1d657066271a552a07988fb03971fc6908b2a09115805d46bb434ab93d34",
+      "uri": "skill://gemini-pro-china/SKILL.md",
+      "summary_approx_tokens": 37
     }
   ]
 }

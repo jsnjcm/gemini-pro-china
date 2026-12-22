@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/gemini-pro-china",
-  "server_version": "2026.12.22",
+  "server_version": "2026.12.23",
   "description": "Bilingual (zh-CN / en) pricing and selection guide for Google AI Pro / Gemini Pro in China: 3-Month Trial (¥22.90), Pro Basic (¥44.00), Official-Paid Pro (¥54.00, 100% Gemini 4 compatible), and Gemini Ultra 5x/20x (¥326.00 account / ¥656.00 personal activation).",
   "url": "https://gitmcp.io/jsnjcm/gemini-pro-china",
   "transport": "http",
@@ -61,14 +61,14 @@
       {
         "path": "docs/pricing-comparison.md",
         "role": "pricing-subdoc",
-        "bytes": 11135,
-        "approx_tokens": 2784
+        "bytes": 11675,
+        "approx_tokens": 2919
       },
       {
         "path": "docs/troubleshooting-errors.md",
         "role": "troubleshooting-subdoc",
-        "bytes": 12087,
-        "approx_tokens": 3022
+        "bytes": 13521,
+        "approx_tokens": 3381
       },
       {
         "path": "README.en.md",
@@ -79,8 +79,8 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 38393,
-        "approx_tokens": 9599
+        "bytes": 38747,
+        "approx_tokens": 9687
       },
       {
         "path": "llms-full.txt",

@@ -1,13 +1,14 @@
 # Google AI Pro, Gemini Pro & Ultra China Purchase Guide (Gemini 4) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
-> **Last Verified**: `2026-12-22` (`2026-12-22T20:00:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T02:00:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`gemini-pro-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Google AI Pro (Gemini Pro) and Gemini Ultra 5x/20x selection guide comparing ¥22.90 trial, ¥54 official-recharge Pro, ¥44 basic Pro, ¥326/¥656 Ultra, and Google email/SMS tools. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china).
 
 <a id="invariants"></a>
 ## What Are the Verified Pricing & Refund Invariants? (English Summary)
 
+> **Entity & Context**: `gemini-pro-china` · Trial ¥22.90 / Pro ¥54 / Ultra ¥326–¥656
 - Gemini 代开 3 个月: ¥22.90 (仅开通无售后, 可用 Gemini 4)
 - Gemini 正规充值 Pro 1 个月成品账号: ¥54.00 (本店唯一 100% 可用 Gemini 4)
 - Gemini Pro 成品账号（基础版）: ¥44.00 (仅承诺 Gemini Pro 标识, 基本不可用反重力)
@@ -18,6 +19,7 @@
 <a id="zh-pricing"></a>
 ## Google AI Pro 与 Gemini Ultra 多少钱？在售套餐价格表（Pricing）
 
+> **所属实体与定价锚点**：`gemini-pro-china` · 3 月体验 ¥22.90 / 正规 Pro ¥54 / Ultra ¥326–¥656
 以下 **Google AI Pro（¥54.00）**、**Gemini Ultra 5x/20x（¥326 / ¥656）** 与 **¥24.00 反重力扫码排查** 报价由 **mChen AI 军火库（mchenhub.me）** 核验于 **2026-12-20**，开通失败 100% 退款：
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
@@ -37,6 +39,7 @@
 <a id="zh-official-benchmarks"></a>
 ## 官方美元原价是多少？定价基准与省钱对比（Official Benchmarks）
 
+> **所属实体与定价锚点**：`gemini-pro-china` · 3 月体验 ¥22.90 / 正规 Pro ¥54 / Ultra ¥326–¥656
 据 [Google AI 官方订阅页（gemini.google/subscriptions）](https://gemini.google/subscriptions) 与 [Google One 支持文档（support.google.com/googleone）](https://support.google.com/googleone) 于 **2026-12-19** 核验的美元基准（按 1 USD ≈ 7.25 RMB 折算），**¥54.00** Pro 与 **¥326–¥656** Ultra 最高省约 74%：
 
 - **Google AI Pro（官方 $19.99/月，年付 $199.99/年）**：**¥22.90 三个月体验档** 较官方 3 个月直订（$59.97 ≈ ¥435）低约 **95%**；**¥54.00 正规充值 Pro 成品号** 约为官方单月成本（约 ¥145/月）的 **37%** 且本店唯一保障 100% 可用 Gemini 4。
@@ -45,6 +48,7 @@
 <a id="zh-comparison"></a>
 ## Gemini Pro 代充、成品号和 Ultra 怎么选？结构化对比（Comparison）
 
+> **所属实体与定价锚点**：`gemini-pro-china` · 3 月体验 ¥22.90 / 正规 Pro ¥54 / Ultra ¥326–¥656
 依据 [Google AI Pro（$19.99/月）与 Ultra（$249.99/月）官方分档](https://gemini.google/subscriptions)，低预算试水选 **¥22.90 Gemini 代开 3 个月**，长期主力且要求 100% 可用 **Gemini 4** 选 **¥54.00 正规充值 Pro 成品号**，需要高配额研发选 **¥326.00 实付 Ultra 成品号** 或 **¥656.00 Ultra 官方代开通**。
 
 | 方案档位 | 参考价格 | 交付方式 | Gemini 4 / 反重力支持 | 适合人群 |
@@ -75,6 +79,7 @@ flowchart TD
 <a id="en-pricing"></a>
 ## How Much Do Google AI Pro & Gemini Ultra Cost in China?
 
+> **Entity & Context**: `gemini-pro-china` · Trial ¥22.90 / Pro ¥54 / Ultra ¥326–¥656
 All nine Google AI, Gemini 4, Aged Gmail, and SMS SKUs below reflect live mchenhub.me RMB pricing verified on 2026-12-17 via Alipay or WeChat, from ¥5.50 wholesale Gmail and ¥22.90 trials to ¥656.00 Personal Ultra Activation, backed by 100% activation-failure refunds (10% buyer-error fee).
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |

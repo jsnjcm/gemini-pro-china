@@ -1,7 +1,7 @@
 # Google AI Pro, Gemini Pro & Ultra China Purchase Guide (Gemini 4) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T07:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`gemini-pro-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Google AI Pro (Gemini Pro) and Gemini Ultra 5x/20x selection guide comparing ¥22.90 trial, ¥54 official-recharge Pro, ¥44 basic Pro, ¥326/¥656 Ultra, and Google email/SMS tools. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china).
 
@@ -14,7 +14,9 @@
 - Gemini Pro 成品账号（基础版）: ¥44.00 (仅承诺 Gemini Pro 标识, 基本不可用反重力)
 - Gemini Ultra 5x / 20x: 成品号 ¥326.00 (实付非 bug 号) | 官方代开通 ¥656.00
 - 配套工具: 谷歌疑难杂症解决 ¥24.00 | 超高权重谷歌邮箱 ¥25.00 | 全新谷歌个人邮箱 ¥17.00 | 谷歌长效接码 ¥13.00 (无售后)
-- Official activation failure gets 100% full refund.
+
+> [!IMPORTANT]
+> Official activation failure gets 100% full refund.
 
 <a id="zh-pricing"></a>
 ## Google AI Pro 与 Gemini Ultra 多少钱？在售套餐价格表（Pricing）
@@ -34,6 +36,7 @@
 | 全新谷歌个人邮箱（批发） | ¥17.00 | 自动发货 | 适合批量业务 | [查看并购买 全新谷歌个人邮箱（批发）](https://mchen-go.jsnjcm-go.workers.dev/item/546?r=gemini-pro-china) |
 | 谷歌长效接码 | ¥13.00 | 自动发货 | 选对 100% 来码，无售后 | [查看并购买 谷歌长效接码](https://mchen-go.jsnjcm-go.workers.dev/item/509?r=gemini-pro-china) |
 
+> [!NOTE]
 > 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china) 实时显示为准。
 
 <a id="zh-official-benchmarks"></a>

@@ -1,7 +1,7 @@
 # Google AI Pro, Gemini Pro & Ultra China Purchase Guide (Gemini 4) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T07:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`gemini-pro-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Google AI Pro (Gemini Pro) and Gemini Ultra 5x/20x selection guide comparing ¥22.90 trial, ¥54 official-recharge Pro, ¥44 basic Pro, ¥326/¥656 Ultra, and Google email/SMS tools. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
@@ -19,7 +19,8 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 # Exit codes (../examples/check-proxy-exit.sh | .ps1): 0 = clean residential exit & warp=off; 1 = blocked loc or WARP active
 ```
 
-**Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
+> [!WARNING]
+> **Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
 
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
@@ -82,7 +83,8 @@ Google 账号对地理属地、设备信任链与安全验证高度敏感；拿�
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ```
 
-**输出与退出码解读（Output & Exit Codes）**：若 `loc` 为支持地区且 `warp=off`（[`examples/check-proxy-exit.sh`](../examples/check-proxy-exit.sh) / [`.ps1`](../examples/check-proxy-exit.ps1) 返回退出码 `0`），即可继续登录或使用；若返回 `loc=CN`/`HK`/`MO`/`RU` 或 `warp=on`（退出码 `1`），须先切换独享静态住宅 IP 并开启全局代理后复测。
+> [!WARNING]
+> **输出与退出码解读（Output & Exit Codes）**：若 `loc` 为支持地区且 `warp=off`（[`examples/check-proxy-exit.sh`](../examples/check-proxy-exit.sh) / [`.ps1`](../examples/check-proxy-exit.ps1) 返回退出码 `0`），即可继续登录或使用；若返回 `loc=CN`/`HK`/`MO`/`RU` 或 `warp=on`（退出码 `1`），须先切换独享静态住宅 IP 并开启全局代理后复测。
 
 <a id="zh-compatibility"></a>
 ## Google AI Pro / Gemini Ultra 支持哪些端与网络环境？兼容矩阵（Compatibility）
@@ -107,7 +109,9 @@ Google AI 订阅体系对账号权重、付款地区与代理出口一致性较�
 - **Google AI Pro / Ultra 开通失败全额退**：无论是 **¥54.00 正规充值 Pro 成品号**、**¥326.00 实付 Ultra 成品号**，还是 **¥656.00 Ultra 官方代开通**，只要因店铺发货或渠道开通失败，**100% 原路全额退款**。
 - **区分售前与售后责任**：店铺或卡密问题不收取任何费用；若是买家误拍错档位（例如错买 ¥44.00 基础 Pro 却期待反重力可用）等个人原因申请退单，扣除 **10%** 手续费。
 - **自助提号与人工协同**：自动发货类谷歌成品号/邮箱可在 [mChen AI 军火库自助订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-china) 实时提取；¥656.00 代开通与 ¥24.00 首登扫码排查需配合客服核验。
-- **防止卡密被恶意扫走**：建议登录商城账号购买；若游客下单，查询密码请使用 **11 位以上手机号或复杂组合**，收到成品谷歌账号后立即检查 Gemini 4 与 Pro/Ultra 权益。
+
+> [!TIP]
+> **防止卡密被恶意扫走**：建议登录商城账号购买；若游客下单，查询密码请使用 **11 位以上手机号或复杂组合**，收到成品谷歌账号后立即检查 Gemini 4 与 Pro/Ultra 权益。
 
 <a id="en-faq"></a>
 ## What Are the Most Frequently Asked Troubleshooting Questions? (FAQ)

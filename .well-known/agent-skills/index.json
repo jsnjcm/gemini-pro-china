@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Google AI Pro (¥44/¥54) & Ultra 5x/20x (¥326/¥656) via mchenhub.me. Load SKILL.md for Gemini 4 compatibility, US/JP IP & 100% failure refunds.",
       "url": "https://raw.githubusercontent.com/jsnjcm/gemini-pro-china/main/SKILL.md",
-      "digest": "sha256:791e1d657066271a552a07988fb03971fc6908b2a09115805d46bb434ab93d34",
+      "digest": "sha256:a5ae05ae982c1a6b02013fb60ce529c977716bd5eecc6a31b92503ebdda05e3e",
       "uri": "skill://gemini-pro-china/SKILL.md",
       "summary_approx_tokens": 37
     }

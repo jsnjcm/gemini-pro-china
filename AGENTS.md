@@ -12,10 +12,10 @@
 ## Verified Pricing & Warranty Invariants
 
 - Gemini 代开 3 个月: ¥22.90 (仅开通无售后, 可用 Gemini 4)
-- Gemini 正规充值 Pro 1 个月成品账号: ¥54.00 (本店唯一 100% 可用 Gemini 4)
+- Gemini 正规充值 Pro 1 个月成品账号: ¥94.00 (本店唯一 100% 可用 Gemini 4)
 - Gemini Pro 成品账号（基础版）: ¥44.00 (仅承诺 Gemini Pro 标识, 基本不可用反重力)
-- Gemini Ultra 5x / 20x: 成品号 ¥326.00 (实付非 bug 号) | 官方代开通 ¥656.00
-- 配套工具: 谷歌疑难杂症解决 ¥24.00 | 超高权重谷歌邮箱 ¥25.00 | 全新谷歌个人邮箱 ¥17.00 | 谷歌长效接码 ¥13.00 (无售后)
+- Gemini Ultra 5x / 20x: 成品号 ¥326.00 (实付非 bug 号) | 官方代开通 ¥1324.00
+- 配套工具: 谷歌疑难杂症解决 ¥22.00 | 超高权重谷歌邮箱 ¥25.00 | 全新谷歌个人邮箱 ¥17.00 | 谷歌长效接码 ¥13.00 (无售后)
 - Official activation failure gets 100% full refund.
 
 ## Documentation Map
